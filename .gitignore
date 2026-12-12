@@ -15,3 +15,6 @@ zones-search.json
 scripts/parse_zones.js
 scripts/check_zone_images.js
 scripts/check_zone_sizes.py
+
+.vercel
+.env*
