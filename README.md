@@ -5,6 +5,8 @@ basketball coach's whiteboard, but for a zerg: open the exact zone being fought
 over, place every member on the map, assign weapons, draw kite routes and collect
 sign-ups before the fight.
 
+**Live site:** https://albion-zerg-board.vercel.app
+
 No build step, no backend, no accounts. Everything is plain HTML, CSS and
 JavaScript, and all board data stays in the browser's `localStorage`.
 
