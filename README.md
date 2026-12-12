@@ -5,7 +5,9 @@ basketball coach's whiteboard, but for a zerg: open the exact zone being fought
 over, place every member on the map, assign weapons, draw kite routes and collect
 sign-ups before the fight.
 
-**Live site:** https://albion-zerg-board.vercel.app
+[![Live site](https://img.shields.io/badge/live-albion--zerg--board.vercel.app-2ea44f?style=flat-square)](https://albion-zerg-board.vercel.app)
+
+**Live site:** <https://albion-zerg-board.vercel.app>
 
 No build step, no backend, no accounts. Everything is plain HTML, CSS and
 JavaScript, and all board data stays in the browser's `localStorage`.
@@ -46,6 +48,10 @@ assets are local, but a local server is recommended so the browser treats the
 weapon data and icons normally.
 
 ## Deploy to Vercel (free Hobby plan)
+
+The site is already deployed at <https://albion-zerg-board.vercel.app>. The Vercel
+project `albion-zerg-board` is connected to this GitHub repository, so every push
+to `main` deploys to production automatically.
 
 The repository root is the site root. `index.html`, `styles.css`, `app.js`,
 `data/` and `assets/` are the only files that need to be deployed.
