@@ -1,0 +1,3728 @@
+[
+ {
+  "id": "0000",
+  "name": "Thetford",
+  "tier": 1,
+  "band": "city",
+  "quality": null,
+  "continent": "royal",
+  "y": 187.29
+ },
+ {
+  "id": "0004",
+  "name": "Swamp Cross",
+  "tier": 2,
+  "band": "city",
+  "quality": null,
+  "continent": "royal",
+  "y": 160.51
+ },
+ {
+  "id": "0005",
+  "name": "Camlann",
+  "tier": 7,
+  "band": "red",
+  "quality": null,
+  "continent": "royal",
+  "y": 243.03
+ },
+ {
+  "id": "0201",
+  "name": "Sleetwater Basin",
+  "tier": 5,
+  "band": "yellow",
+  "quality": null,
+  "continent": "royal",
+  "y": 192.61
+ },
+ {
+  "id": "0202",
+  "name": "Chillhag",
+  "tier": 3,
+  "band": "safe",
+  "quality": null,
+  "continent": "royal",
+  "y": 173.23
+ },
+ {
+  "id": "0203",
+  "name": "Willowsigh Marsh",
+  "tier": 5,
+  "band": "yellow",
+  "quality": null,
+  "continent": "royal",
+  "y": 200.54
+ },
+ {
+  "id": "0204",
+  "name": "Windripple Fen",
+  "tier": 4,
+  "band": "safe",
+  "quality": null,
+  "continent": "royal",
+  "y": 176.07
+ },
+ {
+  "id": "0205",
+  "name": "Stinkhag",
+  "tier": 3,
+  "band": "safe",
+  "quality": null,
+  "continent": "royal",
+  "y": 179.41
+ },
+ {
+  "id": "0206",
+  "name": "Dusklight Fen",
+  "tier": 4,
+  "band": "safe",
+  "quality": null,
+  "continent": "royal",
+  "y": 191.27
+ },
+ {
+  "id": "0207",
+  "name": "Nightcreak Marsh",
+  "tier": 5,
+  "band": "yellow",
+  "quality": null,
+  "continent": "royal",
+  "y": 217.69
+ },
+ {
+  "id": "0208",
+  "name": "Stumprot Swamp",
+  "tier": 6,
+  "band": "red",
+  "quality": null,
+  "continent": "royal",
+  "y": 247.18
+ },
+ {
+  "id": "0209",
+  "name": "Dewleaf Fen",
+  "tier": 5,
+  "band": "safe",
+  "quality": null,
+  "continent": "royal",
+  "y": 209.42
+ },
+ {
+  "id": "0210",
+  "name": "Wispwhisper Marsh",
+  "tier": 6,
+  "band": "yellow",
+  "quality": null,
+  "continent": "royal",
+  "y": 223.59
+ },
+ {
+  "id": "0211",
+  "name": "Spectral Sump",
+  "tier": 6,
+  "band": "red",
+  "quality": null,
+  "continent": "royal",
+  "y": 214.84
+ },
+ {
+  "id": "0212",
+  "name": "Bonepool Marsh",
+  "tier": 6,
+  "band": "yellow",
+  "quality": null,
+  "continent": "royal",
+  "y": 235.28
+ },
+ {
+  "id": "0213",
+  "name": "Curlew Fen",
+  "tier": 4,
+  "band": "safe",
+  "quality": null,
+  "continent": "royal",
+  "y": 250.45
+ },
+ {
+  "id": "0214",
+  "name": "Slimehag",
+  "tier": 3,
+  "band": "safe",
+  "quality": null,
+  "continent": "royal",
+  "y": 267.64
+ },
+ {
+  "id": "0215",
+  "name": "Murky Fen",
+  "tier": 4,
+  "band": "safe",
+  "quality": null,
+  "continent": "royal",
+  "y": 144.65
+ },
+ {
+  "id": "0216",
+  "name": "Fog Fen",
+  "tier": 4,
+  "band": "safe",
+  "quality": null,
+  "continent": "royal",
+  "y": 187.23
+ },
+ {
+  "id": "0217",
+  "name": "Drownhorse Basin",
+  "tier": 5,
+  "band": "yellow",
+  "quality": null,
+  "continent": "royal",
+  "y": 159.27
+ },
+ {
+  "id": "0218",
+  "name": "Slithertail Marsh",
+  "tier": 5,
+  "band": "yellow",
+  "quality": null,
+  "continent": "royal",
+  "y": 225.19
+ },
+ {
+  "id": "0219",
+  "name": "Wanderlure Basin",
+  "tier": 5,
+  "band": "yellow",
+  "quality": null,
+  "continent": "royal",
+  "y": 232.99
+ },
+ {
+  "id": "0220",
+  "name": "Falsestep Marsh",
+  "tier": 5,
+  "band": "yellow",
+  "quality": null,
+  "continent": "royal",
+  "y": 201.41
+ },
+ {
+  "id": "0221",
+  "name": "Darkground Swamp",
+  "tier": 6,
+  "band": "red",
+  "quality": null,
+  "continent": "royal",
+  "y": 222.22
+ },
+ {
+  "id": "0222",
+  "name": "Anklesnag Mire",
+  "tier": 6,
+  "band": "red",
+  "quality": null,
+  "continent": "royal",
+  "y": 231.2
+ },
+ {
+  "id": "0223",
+  "name": "Dusktree Swamp",
+  "tier": 6,
+  "band": "red",
+  "quality": null,
+  "continent": "royal",
+  "y": 229.14
+ },
+ {
+  "id": "1000",
+  "name": "Lymhurst",
+  "tier": 1,
+  "band": "city",
+  "quality": null,
+  "continent": "royal",
+  "y": 313.69
+ },
+ {
+  "id": "1006",
+  "name": "Forest Cross",
+  "tier": 2,
+  "band": "city",
+  "quality": null,
+  "continent": "royal",
+  "y": 333.01
+ },
+ {
+  "id": "1007",
+  "name": "Inis Mon",
+  "tier": 5,
+  "band": "yellow",
+  "quality": null,
+  "continent": "royal",
+  "y": 262.17
+ },
+ {
+  "id": "1201",
+  "name": "Larchroad",
+  "tier": 3,
+  "band": "safe",
+  "quality": null,
+  "continent": "royal",
+  "y": 207.49
+ },
+ {
+  "id": "1202",
+  "name": "Russerdell",
+  "tier": 5,
+  "band": "safe",
+  "quality": null,
+  "continent": "royal",
+  "y": 232.57
+ },
+ {
+  "id": "1203",
+  "name": "Rowanwood",
+  "tier": 6,
+  "band": "yellow",
+  "quality": null,
+  "continent": "royal",
+  "y": 244.96
+ },
+ {
+  "id": "1204",
+  "name": "Oakcopse",
+  "tier": 5,
+  "band": "safe",
+  "quality": null,
+  "continent": "royal",
+  "y": 257.71
+ },
+ {
+  "id": "1205",
+  "name": "Highbole Glen",
+  "tier": 6,
+  "band": "red",
+  "quality": null,
+  "continent": "royal",
+  "y": 278.99
+ },
+ {
+  "id": "1206",
+  "name": "Willow Wood",
+  "tier": 5,
+  "band": "yellow",
+  "quality": null,
+  "continent": "royal",
+  "y": 334.67
+ },
+ {
+  "id": "1207",
+  "name": "Birchcopse",
+  "tier": 4,
+  "band": "safe",
+  "quality": null,
+  "continent": "royal",
+  "y": 307.32
+ },
+ {
+  "id": "1208",
+  "name": "Redlake",
+  "tier": 3,
+  "band": "safe",
+  "quality": null,
+  "continent": "royal",
+  "y": 318.19
+ },
+ {
+  "id": "1209",
+  "name": "Longtimber Glen",
+  "tier": 6,
+  "band": "red",
+  "quality": null,
+  "continent": "royal",
+  "y": 283.97
+ },
+ {
+  "id": "1210",
+  "name": "Murkweald",
+  "tier": 7,
+  "band": "red",
+  "quality": null,
+  "continent": "royal",
+  "y": 321.91
+ },
+ {
+  "id": "1211",
+  "name": "Yew Wood",
+  "tier": 5,
+  "band": "yellow",
+  "quality": null,
+  "continent": "royal",
+  "y": 286.05
+ },
+ {
+  "id": "1212",
+  "name": "Stagbourne",
+  "tier": 3,
+  "band": "safe",
+  "quality": null,
+  "continent": "royal",
+  "y": 327.88
+ },
+ {
+  "id": "1213",
+  "name": "Wyre Forest",
+  "tier": 6,
+  "band": "red",
+  "quality": null,
+  "continent": "royal",
+  "y": 294.24
+ },
+ {
+  "id": "1214",
+  "name": "Hornbeam Wood",
+  "tier": 5,
+  "band": "yellow",
+  "quality": null,
+  "continent": "royal",
+  "y": 294.64
+ },
+ {
+  "id": "1215",
+  "name": "Ferndell",
+  "tier": 4,
+  "band": "safe",
+  "quality": null,
+  "continent": "royal",
+  "y": 321.36
+ },
+ {
+  "id": "1216",
+  "name": "Flynsdell",
+  "tier": 4,
+  "band": "safe",
+  "quality": null,
+  "continent": "royal",
+  "y": 287.43
+ },
+ {
+  "id": "1217",
+  "name": "Pinecopse",
+  "tier": 5,
+  "band": "safe",
+  "quality": null,
+  "continent": "royal",
+  "y": 377.52
+ },
+ {
+  "id": "1218",
+  "name": "Deeproot Wood",
+  "tier": 6,
+  "band": "yellow",
+  "quality": null,
+  "continent": "royal",
+  "y": 317.84
+ },
+ {
+  "id": "1220",
+  "name": "Aspenwood",
+  "tier": 5,
+  "band": "yellow",
+  "quality": null,
+  "continent": "royal",
+  "y": 274.72
+ },
+ {
+  "id": "1221",
+  "name": "Spindlewood",
+  "tier": 6,
+  "band": "yellow",
+  "quality": null,
+  "continent": "royal",
+  "y": 350.18
+ },
+ {
+  "id": "1222",
+  "name": "Owlsong Glen",
+  "tier": 6,
+  "band": "red",
+  "quality": null,
+  "continent": "royal",
+  "y": 266.92
+ },
+ {
+  "id": "1223",
+  "name": "Nightbloom Forest",
+  "tier": 6,
+  "band": "red",
+  "quality": null,
+  "continent": "royal",
+  "y": 276.42
+ },
+ {
+  "id": "1246",
+  "name": "Cedarcopse",
+  "tier": 4,
+  "band": "safe",
+  "quality": null,
+  "continent": "royal",
+  "y": 215.29
+ },
+ {
+  "id": "2000",
+  "name": "Bridgewatch",
+  "tier": 1,
+  "band": "city",
+  "quality": null,
+  "continent": "royal",
+  "y": 370.8
+ },
+ {
+  "id": "2002",
+  "name": "Steppe Cross",
+  "tier": 2,
+  "band": "city",
+  "quality": null,
+  "continent": "royal",
+  "y": 403.6
+ },
+ {
+  "id": "2009",
+  "name": "Astolat",
+  "tier": 6,
+  "band": "red",
+  "quality": null,
+  "continent": "royal",
+  "y": 336.82
+ },
+ {
+  "id": "2201",
+  "name": "Kindlegrass Steppe",
+  "tier": 6,
+  "band": "red",
+  "quality": null,
+  "continent": "royal",
+  "y": 343.88
+ },
+ {
+  "id": "2202",
+  "name": "Cracked Earth",
+  "tier": 3,
+  "band": "safe",
+  "quality": null,
+  "continent": "royal",
+  "y": 345.57
+ },
+ {
+  "id": "2203",
+  "name": "Roastcorpse Steppe",
+  "tier": 6,
+  "band": "red",
+  "quality": null,
+  "continent": "royal",
+  "y": 299.84
+ },
+ {
+  "id": "2204",
+  "name": "Deadvein Gully",
+  "tier": 6,
+  "band": "red",
+  "quality": null,
+  "continent": "royal",
+  "y": 312.83
+ },
+ {
+  "id": "2205",
+  "name": "Shiftshadow Expanse",
+  "tier": 7,
+  "band": "red",
+  "quality": null,
+  "continent": "royal",
+  "y": 328.66
+ },
+ {
+  "id": "2206",
+  "name": "Parchthroat Plain",
+  "tier": 6,
+  "band": "yellow",
+  "quality": null,
+  "continent": "royal",
+  "y": 380.18
+ },
+ {
+  "id": "2207",
+  "name": "Drywater Meadow",
+  "tier": 4,
+  "band": "safe",
+  "quality": null,
+  "continent": "royal",
+  "y": 391.8
+ },
+ {
+  "id": "2208",
+  "name": "Slowtree Plain",
+  "tier": 5,
+  "band": "yellow",
+  "quality": null,
+  "continent": "royal",
+  "y": 351.59
+ },
+ {
+  "id": "2209",
+  "name": "Lazygrass Plain",
+  "tier": 5,
+  "band": "yellow",
+  "quality": null,
+  "continent": "royal",
+  "y": 356.61
+ },
+ {
+  "id": "2210",
+  "name": "Snapshaft Trough",
+  "tier": 5,
+  "band": "yellow",
+  "quality": null,
+  "continent": "royal",
+  "y": 374.94
+ },
+ {
+  "id": "2211",
+  "name": "Smoothfloor Cleft",
+  "tier": 4,
+  "band": "safe",
+  "quality": null,
+  "continent": "royal",
+  "y": 362.48
+ },
+ {
+  "id": "2212",
+  "name": "Longmarch Meadow",
+  "tier": 4,
+  "band": "safe",
+  "quality": null,
+  "continent": "royal",
+  "y": 387.5
+ },
+ {
+  "id": "2213",
+  "name": "Steelhide Meadow",
+  "tier": 5,
+  "band": "safe",
+  "quality": null,
+  "continent": "royal",
+  "y": 392.19
+ },
+ {
+  "id": "2214",
+  "name": "Fractured Ground",
+  "tier": 3,
+  "band": "safe",
+  "quality": null,
+  "continent": "royal",
+  "y": 384.27
+ },
+ {
+  "id": "2215",
+  "name": "Prospector's Hope",
+  "tier": 3,
+  "band": "safe",
+  "quality": null,
+  "continent": "royal",
+  "y": 401.33
+ },
+ {
+  "id": "2216",
+  "name": "Dryfield Meadow",
+  "tier": 4,
+  "band": "safe",
+  "quality": null,
+  "continent": "royal",
+  "y": 359.9
+ },
+ {
+  "id": "2217",
+  "name": "Sandgust Cleft",
+  "tier": 5,
+  "band": "safe",
+  "quality": null,
+  "continent": "royal",
+  "y": 400.06
+ },
+ {
+  "id": "2218",
+  "name": "Longshadow Plain",
+  "tier": 5,
+  "band": "yellow",
+  "quality": null,
+  "continent": "royal",
+  "y": 365.93
+ },
+ {
+  "id": "2219",
+  "name": "Flatriver Trough",
+  "tier": 5,
+  "band": "yellow",
+  "quality": null,
+  "continent": "royal",
+  "y": 344.22
+ },
+ {
+  "id": "2220",
+  "name": "Redstone Plain",
+  "tier": 5,
+  "band": "yellow",
+  "quality": null,
+  "continent": "royal",
+  "y": 350.25
+ },
+ {
+  "id": "2221",
+  "name": "Flimmerair Steppe",
+  "tier": 6,
+  "band": "red",
+  "quality": null,
+  "continent": "royal",
+  "y": 309.01
+ },
+ {
+  "id": "2222",
+  "name": "Goldshimmer Plain",
+  "tier": 6,
+  "band": "yellow",
+  "quality": null,
+  "continent": "royal",
+  "y": 337.64
+ },
+ {
+  "id": "3002",
+  "name": "Highland Cross",
+  "tier": 2,
+  "band": "city",
+  "quality": null,
+  "continent": "royal",
+  "y": 302.44
+ },
+ {
+  "id": "3003",
+  "name": "Caerleon",
+  "tier": 7,
+  "band": "city",
+  "quality": null,
+  "continent": "royal",
+  "y": 288.95
+ },
+ {
+  "id": "3004",
+  "name": "Martlock",
+  "tier": 1,
+  "band": "city",
+  "quality": null,
+  "continent": "royal",
+  "y": 280.33
+ },
+ {
+  "id": "3201",
+  "name": "Birken Fell",
+  "tier": 6,
+  "band": "red",
+  "quality": null,
+  "continent": "royal",
+  "y": 271.68
+ },
+ {
+  "id": "3202",
+  "name": "Mardale",
+  "tier": 6,
+  "band": "red",
+  "quality": null,
+  "continent": "royal",
+  "y": 285.28
+ },
+ {
+  "id": "3203",
+  "name": "Lewsdon Hill",
+  "tier": 5,
+  "band": "yellow",
+  "quality": null,
+  "continent": "royal",
+  "y": 248.39
+ },
+ {
+  "id": "3204",
+  "name": "Eldon Hill",
+  "tier": 5,
+  "band": "yellow",
+  "quality": null,
+  "continent": "royal",
+  "y": 263.14
+ },
+ {
+  "id": "3205",
+  "name": "Gutras Hill",
+  "tier": 5,
+  "band": "yellow",
+  "quality": null,
+  "continent": "royal",
+  "y": 273.23
+ },
+ {
+  "id": "3206",
+  "name": "Haytor",
+  "tier": 4,
+  "band": "safe",
+  "quality": null,
+  "continent": "royal",
+  "y": 259.19
+ },
+ {
+  "id": "3207",
+  "name": "Blackthorn Quarry",
+  "tier": 4,
+  "band": "safe",
+  "quality": null,
+  "continent": "royal",
+  "y": 296.7
+ },
+ {
+  "id": "3208",
+  "name": "Bowscale Fell",
+  "tier": 6,
+  "band": "red",
+  "quality": null,
+  "continent": "royal",
+  "y": 248.54
+ },
+ {
+  "id": "3209",
+  "name": "Brent Knoll",
+  "tier": 3,
+  "band": "safe",
+  "quality": null,
+  "continent": "royal",
+  "y": 283.53
+ },
+ {
+  "id": "3210",
+  "name": "Mase Knoll",
+  "tier": 3,
+  "band": "safe",
+  "quality": null,
+  "continent": "royal",
+  "y": 300.51
+ },
+ {
+  "id": "3211",
+  "name": "Saddle Tor",
+  "tier": 5,
+  "band": "safe",
+  "quality": null,
+  "continent": "royal",
+  "y": 376.36
+ },
+ {
+  "id": "3212",
+  "name": "Croker Hill",
+  "tier": 5,
+  "band": "yellow",
+  "quality": null,
+  "continent": "royal",
+  "y": 324.87
+ },
+ {
+  "id": "3213",
+  "name": "Vixen Tor",
+  "tier": 4,
+  "band": "safe",
+  "quality": null,
+  "continent": "royal",
+  "y": 368.16
+ },
+ {
+  "id": "3214",
+  "name": "Haldon Tor",
+  "tier": 4,
+  "band": "safe",
+  "quality": null,
+  "continent": "royal",
+  "y": 312.55
+ },
+ {
+  "id": "3215",
+  "name": "Goffers Knoll",
+  "tier": 3,
+  "band": "safe",
+  "quality": null,
+  "continent": "royal",
+  "y": 378.13
+ },
+ {
+  "id": "3216",
+  "name": "Kilmar Tor",
+  "tier": 5,
+  "band": "safe",
+  "quality": null,
+  "continent": "royal",
+  "y": 363.25
+ },
+ {
+  "id": "3217",
+  "name": "Carns Hill",
+  "tier": 6,
+  "band": "yellow",
+  "quality": null,
+  "continent": "royal",
+  "y": 331.68
+ },
+ {
+  "id": "3218",
+  "name": "Brons Hill",
+  "tier": 6,
+  "band": "yellow",
+  "quality": null,
+  "continent": "royal",
+  "y": 356.57
+ },
+ {
+  "id": "3219",
+  "name": "Felniks Hill",
+  "tier": 6,
+  "band": "yellow",
+  "quality": null,
+  "continent": "royal",
+  "y": 343.17
+ },
+ {
+  "id": "3220",
+  "name": "Adrens Hill",
+  "tier": 5,
+  "band": "yellow",
+  "quality": null,
+  "continent": "royal",
+  "y": 307.39
+ },
+ {
+  "id": "3221",
+  "name": "Garrow Fell",
+  "tier": 6,
+  "band": "red",
+  "quality": null,
+  "continent": "royal",
+  "y": 302.5
+ },
+ {
+  "id": "3222",
+  "name": "Broken Fell",
+  "tier": 6,
+  "band": "red",
+  "quality": null,
+  "continent": "royal",
+  "y": 319.95
+ },
+ {
+  "id": "3245",
+  "name": "Runnel Sink",
+  "tier": 7,
+  "band": "red",
+  "quality": null,
+  "continent": "royal",
+  "y": 274.81
+ },
+ {
+  "id": "3249",
+  "name": "Bellever Tor",
+  "tier": 5,
+  "band": "safe",
+  "quality": null,
+  "continent": "royal",
+  "y": 335.15
+ },
+ {
+  "id": "4000",
+  "name": "Fort Sterling",
+  "tier": 1,
+  "band": "city",
+  "quality": null,
+  "continent": "royal",
+  "y": 208.91
+ },
+ {
+  "id": "4006",
+  "name": "Mountain Cross",
+  "tier": 2,
+  "band": "city",
+  "quality": null,
+  "continent": "royal",
+  "y": 179.07
+ },
+ {
+  "id": "4201",
+  "name": "Pen Garn",
+  "tier": 5,
+  "band": "safe",
+  "quality": null,
+  "continent": "royal",
+  "y": 180.33
+ },
+ {
+  "id": "4202",
+  "name": "Bryn Gorge",
+  "tier": 3,
+  "band": "safe",
+  "quality": null,
+  "continent": "royal",
+  "y": 184.14
+ },
+ {
+  "id": "4203",
+  "name": "Crose Gorge",
+  "tier": 3,
+  "band": "safe",
+  "quality": null,
+  "continent": "royal",
+  "y": 191.47
+ },
+ {
+  "id": "4204",
+  "name": "Pen Kerrig",
+  "tier": 4,
+  "band": "safe",
+  "quality": null,
+  "continent": "royal",
+  "y": 227.26
+ },
+ {
+  "id": "4205",
+  "name": "Cairn Gorm",
+  "tier": 5,
+  "band": "yellow",
+  "quality": null,
+  "continent": "royal",
+  "y": 194.24
+ },
+ {
+  "id": "4206",
+  "name": "Tharcal Fissure",
+  "tier": 5,
+  "band": "yellow",
+  "quality": null,
+  "continent": "royal",
+  "y": 235.27
+ },
+ {
+  "id": "4207",
+  "name": "Pen Gent",
+  "tier": 4,
+  "band": "safe",
+  "quality": null,
+  "continent": "royal",
+  "y": 184.09
+ },
+ {
+  "id": "4208",
+  "name": "Mawar Gorge",
+  "tier": 4,
+  "band": "safe",
+  "quality": null,
+  "continent": "royal",
+  "y": 213.86
+ },
+ {
+  "id": "4209",
+  "name": "Cairn Darg",
+  "tier": 5,
+  "band": "yellow",
+  "quality": null,
+  "continent": "royal",
+  "y": 245.26
+ },
+ {
+  "id": "4210",
+  "name": "Gwan Gorge",
+  "tier": 3,
+  "band": "safe",
+  "quality": null,
+  "continent": "royal",
+  "y": 164.72
+ },
+ {
+  "id": "4211",
+  "name": "Creag Garr",
+  "tier": 6,
+  "band": "red",
+  "quality": null,
+  "continent": "royal",
+  "y": 248.05
+ },
+ {
+  "id": "4212",
+  "name": "Cairn Glascore",
+  "tier": 5,
+  "band": "yellow",
+  "quality": null,
+  "continent": "royal",
+  "y": 204.41
+ },
+ {
+  "id": "4213",
+  "name": "Cairn Camain",
+  "tier": 5,
+  "band": "yellow",
+  "quality": null,
+  "continent": "royal",
+  "y": 226.4
+ },
+ {
+  "id": "4214",
+  "name": "Cairn Fidair",
+  "tier": 5,
+  "band": "yellow",
+  "quality": null,
+  "continent": "royal",
+  "y": 208.12
+ },
+ {
+  "id": "4215",
+  "name": "Malag Crevasse",
+  "tier": 6,
+  "band": "red",
+  "quality": null,
+  "continent": "royal",
+  "y": 255.95
+ },
+ {
+  "id": "4216",
+  "name": "Creag Morr",
+  "tier": 6,
+  "band": "red",
+  "quality": null,
+  "continent": "royal",
+  "y": 271.2
+ },
+ {
+  "id": "4217",
+  "name": "Pen Fenair",
+  "tier": 5,
+  "band": "safe",
+  "quality": null,
+  "continent": "royal",
+  "y": 148.55
+ },
+ {
+  "id": "4218",
+  "name": "Cairn Drain",
+  "tier": 6,
+  "band": "yellow",
+  "quality": null,
+  "continent": "royal",
+  "y": 251.79
+ },
+ {
+  "id": "4219",
+  "name": "Caulder Fissure",
+  "tier": 6,
+  "band": "yellow",
+  "quality": null,
+  "continent": "royal",
+  "y": 166.95
+ },
+ {
+  "id": "4220",
+  "name": "Cairn Cloch",
+  "tier": 6,
+  "band": "yellow",
+  "quality": null,
+  "continent": "royal",
+  "y": 176.8
+ },
+ {
+  "id": "4221",
+  "name": "Creag Dhor",
+  "tier": 6,
+  "band": "red",
+  "quality": null,
+  "continent": "royal",
+  "y": 232.16
+ },
+ {
+  "id": "4222",
+  "name": "Creag Meagir",
+  "tier": 6,
+  "band": "red",
+  "quality": null,
+  "continent": "royal",
+  "y": 245.85
+ },
+ {
+  "id": "4223",
+  "name": "Domhain Chasm",
+  "tier": 7,
+  "band": "red",
+  "quality": null,
+  "continent": "royal",
+  "y": 261.74
+ },
+ {
+  "id": "4249",
+  "name": "Pen Uchaf",
+  "tier": 4,
+  "band": "safe",
+  "quality": null,
+  "continent": "royal",
+  "y": 162.11
+ },
+ {
+  "id": "0008",
+  "name": "Morgana's Rest",
+  "tier": 1,
+  "band": "city",
+  "quality": null,
+  "continent": "outlands",
+  "y": -261.14
+ },
+ {
+  "id": "0301",
+  "name": "Thetford Portal",
+  "tier": 1,
+  "band": "city",
+  "quality": null,
+  "continent": "outlands",
+  "y": -337.02
+ },
+ {
+  "id": "0305",
+  "name": "Wetgrave Bog",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q2",
+  "continent": "outlands",
+  "y": -144.96
+ },
+ {
+  "id": "0306",
+  "name": "Scuttlesink Pools",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q2",
+  "continent": "outlands",
+  "y": -373.14
+ },
+ {
+  "id": "0307",
+  "name": "Meltwater Bog",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q3",
+  "continent": "outlands",
+  "y": -282.28
+ },
+ {
+  "id": "0308",
+  "name": "Drownfield Course",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q2",
+  "continent": "outlands",
+  "y": -316.34
+ },
+ {
+  "id": "0309",
+  "name": "Widemoor Shore",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q1",
+  "continent": "outlands",
+  "y": -365.23
+ },
+ {
+  "id": "0310",
+  "name": "Drownfield Mire",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q3",
+  "continent": "outlands",
+  "y": -286.97
+ },
+ {
+  "id": "0311",
+  "name": "Runnelvein Slough",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q5",
+  "continent": "outlands",
+  "y": -166.17
+ },
+ {
+  "id": "0312",
+  "name": "Widemoor Pool",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q1",
+  "continent": "outlands",
+  "y": -341.96
+ },
+ {
+  "id": "0313",
+  "name": "Drownfield Fen",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q5",
+  "continent": "outlands",
+  "y": -250.95
+ },
+ {
+  "id": "0314",
+  "name": "Willowshade Wetlands",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q1",
+  "continent": "outlands",
+  "y": -304.27
+ },
+ {
+  "id": "0315",
+  "name": "Skullmarsh Lower",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q1",
+  "continent": "outlands",
+  "y": -3.25
+ },
+ {
+  "id": "0316",
+  "name": "Widemoor Estuary",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q1",
+  "continent": "outlands",
+  "y": -322.36
+ },
+ {
+  "id": "0317",
+  "name": "Widemoor Delta",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q1",
+  "continent": "outlands",
+  "y": -330.08
+ },
+ {
+  "id": "0318",
+  "name": "Willowshade Mire",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q2",
+  "continent": "outlands",
+  "y": -252.08
+ },
+ {
+  "id": "0319",
+  "name": "Willowshade Lake",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q3",
+  "continent": "outlands",
+  "y": -243.88
+ },
+ {
+  "id": "0320",
+  "name": "Willowshade Icemarsh",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q3",
+  "continent": "outlands",
+  "y": -244.23
+ },
+ {
+  "id": "0321",
+  "name": "Springsump Basin",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q3",
+  "continent": "outlands",
+  "y": -4.45
+ },
+ {
+  "id": "0322",
+  "name": "Longfen Marsh",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q4",
+  "continent": "outlands",
+  "y": -50.42
+ },
+ {
+  "id": "0323",
+  "name": "Mudfoot Sump",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q1",
+  "continent": "outlands",
+  "y": -90.58
+ },
+ {
+  "id": "0324",
+  "name": "Scuttlesink Mouth",
+  "tier": 6,
+  "band": "black",
+  "quality": "Q2",
+  "continent": "outlands",
+  "y": -384.38
+ },
+ {
+  "id": "0325",
+  "name": "Meltwater Delta",
+  "tier": 6,
+  "band": "black",
+  "quality": "Q2",
+  "continent": "outlands",
+  "y": -301.79
+ },
+ {
+  "id": "0326",
+  "name": "Runnelvein Bog",
+  "tier": 6,
+  "band": "black",
+  "quality": "Q3",
+  "continent": "outlands",
+  "y": -176.07
+ },
+ {
+  "id": "0327",
+  "name": "Widemoor Hills",
+  "tier": 6,
+  "band": "black",
+  "quality": "Q1",
+  "continent": "outlands",
+  "y": -354.37
+ },
+ {
+  "id": "0328",
+  "name": "Drownfield Wetland",
+  "tier": 6,
+  "band": "black",
+  "quality": "Q2",
+  "continent": "outlands",
+  "y": -311.7
+ },
+ {
+  "id": "0329",
+  "name": "Drownfield Slough",
+  "tier": 6,
+  "band": "black",
+  "quality": "Q4",
+  "continent": "outlands",
+  "y": -270.25
+ },
+ {
+  "id": "0330",
+  "name": "Widemoor End",
+  "tier": 6,
+  "band": "black",
+  "quality": "Q1",
+  "continent": "outlands",
+  "y": -325.24
+ },
+ {
+  "id": "0331",
+  "name": "Willowshade Pools",
+  "tier": 6,
+  "band": "black",
+  "quality": "Q2",
+  "continent": "outlands",
+  "y": -295.43
+ },
+ {
+  "id": "0332",
+  "name": "Drownfield Rut",
+  "tier": 6,
+  "band": "black",
+  "quality": "Q5",
+  "continent": "outlands",
+  "y": -247.06
+ },
+ {
+  "id": "0333",
+  "name": "Widemoor Woods",
+  "tier": 6,
+  "band": "black",
+  "quality": "Q1",
+  "continent": "outlands",
+  "y": -300.17
+ },
+ {
+  "id": "0334",
+  "name": "Widemoor Flats",
+  "tier": 6,
+  "band": "black",
+  "quality": "Q1",
+  "continent": "outlands",
+  "y": -291.05
+ },
+ {
+  "id": "0335",
+  "name": "Springsump Wetland",
+  "tier": 6,
+  "band": "black",
+  "quality": "Q3",
+  "continent": "outlands",
+  "y": -11.73
+ },
+ {
+  "id": "0336",
+  "name": "Longfen Arms",
+  "tier": 6,
+  "band": "black",
+  "quality": "Q3",
+  "continent": "outlands",
+  "y": -32.31
+ },
+ {
+  "id": "0337",
+  "name": "Mudfoot Mounds",
+  "tier": 6,
+  "band": "black",
+  "quality": "Q1",
+  "continent": "outlands",
+  "y": -82.02
+ },
+ {
+  "id": "0338",
+  "name": "Meltwater Sump",
+  "tier": 7,
+  "band": "black",
+  "quality": "Q2",
+  "continent": "outlands",
+  "y": -314.66
+ },
+ {
+  "id": "0339",
+  "name": "Wetgrave Swale",
+  "tier": 7,
+  "band": "black",
+  "quality": "Q3",
+  "continent": "outlands",
+  "y": -159.45
+ },
+ {
+  "id": "0340",
+  "name": "Drownfield Quag",
+  "tier": 7,
+  "band": "black",
+  "quality": "Q4",
+  "continent": "outlands",
+  "y": -262.2
+ },
+ {
+  "id": "0341",
+  "name": "Runnelvein Sink",
+  "tier": 7,
+  "band": "black",
+  "quality": "Q5",
+  "continent": "outlands",
+  "y": -151.25
+ },
+ {
+  "id": "0342",
+  "name": "Wetgrave Marsh",
+  "tier": 7,
+  "band": "black",
+  "quality": "Q2",
+  "continent": "outlands",
+  "y": -130.86
+ },
+ {
+  "id": "0343",
+  "name": "Skullmarsh Upper",
+  "tier": 7,
+  "band": "black",
+  "quality": "Q1",
+  "continent": "outlands",
+  "y": -18.46
+ },
+ {
+  "id": "0344",
+  "name": "Willowshade Hills",
+  "tier": 7,
+  "band": "black",
+  "quality": "Q2",
+  "continent": "outlands",
+  "y": -276.41
+ },
+ {
+  "id": "0345",
+  "name": "Willowshade Sink",
+  "tier": 7,
+  "band": "black",
+  "quality": "Q3",
+  "continent": "outlands",
+  "y": -262.41
+ },
+ {
+  "id": "0346",
+  "name": "Deathwisp Sink",
+  "tier": 7,
+  "band": "black",
+  "quality": "Q5",
+  "continent": "outlands",
+  "y": -216.54
+ },
+ {
+  "id": "0347",
+  "name": "Deathwisp Bog",
+  "tier": 7,
+  "band": "black",
+  "quality": "Q6",
+  "continent": "outlands",
+  "y": -171.26
+ },
+ {
+  "id": "0348",
+  "name": "Widemoor Fen",
+  "tier": 7,
+  "band": "black",
+  "quality": "Q2",
+  "continent": "outlands",
+  "y": -278.95
+ },
+ {
+  "id": "0349",
+  "name": "Sunkenbough Woods",
+  "tier": 7,
+  "band": "black",
+  "quality": "Q4",
+  "continent": "outlands",
+  "y": -55.59
+ },
+ {
+  "id": "0350",
+  "name": "Twinchannel Narrows",
+  "tier": 7,
+  "band": "black",
+  "quality": "Q3",
+  "continent": "outlands",
+  "y": -192.65
+ },
+ {
+  "id": "0351",
+  "name": "Springsump Melt",
+  "tier": 7,
+  "band": "black",
+  "quality": "Q2",
+  "continent": "outlands",
+  "y": 3.11
+ },
+ {
+  "id": "0352",
+  "name": "Longfen Veins",
+  "tier": 7,
+  "band": "black",
+  "quality": "Q4",
+  "continent": "outlands",
+  "y": -62.08
+ },
+ {
+  "id": "0353",
+  "name": "Scuttlesink Marsh",
+  "tier": 8,
+  "band": "black",
+  "quality": "Q3",
+  "continent": "outlands",
+  "y": -362.25
+ },
+ {
+  "id": "0354",
+  "name": "Meltwater Channel",
+  "tier": 8,
+  "band": "black",
+  "quality": "Q3",
+  "continent": "outlands",
+  "y": -271.25
+ },
+ {
+  "id": "0355",
+  "name": "Drownfield Sink",
+  "tier": 8,
+  "band": "black",
+  "quality": "Q6",
+  "continent": "outlands",
+  "y": -230.38
+ },
+ {
+  "id": "0356",
+  "name": "Black Monastery",
+  "tier": 8,
+  "band": "black",
+  "quality": "Q6",
+  "continent": "outlands",
+  "y": -191.85
+ },
+ {
+  "id": "0357",
+  "name": "Unhallowed Cloister",
+  "tier": 8,
+  "band": "black",
+  "quality": "Q4",
+  "continent": "outlands",
+  "y": -202.49
+ },
+ {
+  "id": "0358",
+  "name": "Sunkenbough Spring",
+  "tier": 8,
+  "band": "black",
+  "quality": "Q4",
+  "continent": "outlands",
+  "y": -36.54
+ },
+ {
+  "id": "0359",
+  "name": "Deathreach Priory",
+  "tier": 8,
+  "band": "black",
+  "quality": "Q3",
+  "continent": "outlands",
+  "y": -78.21
+ },
+ {
+  "id": "1012",
+  "name": "Merlyn's Rest",
+  "tier": 1,
+  "band": "city",
+  "quality": null,
+  "continent": "outlands",
+  "y": -95.41
+ },
+ {
+  "id": "1301",
+  "name": "Lymhurst Portal",
+  "tier": 1,
+  "band": "city",
+  "quality": null,
+  "continent": "outlands",
+  "y": -29.77
+ },
+ {
+  "id": "1305",
+  "name": "Brambleshore Hinterlands",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q2",
+  "continent": "outlands",
+  "y": -370.95
+ },
+ {
+  "id": "1306",
+  "name": "Deepwood Dell",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q1",
+  "continent": "outlands",
+  "y": -238.44
+ },
+ {
+  "id": "1307",
+  "name": "Greenshore Peninsula",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q2",
+  "continent": "outlands",
+  "y": -67.67
+ },
+ {
+  "id": "1308",
+  "name": "Giantweald Dale",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q2",
+  "continent": "outlands",
+  "y": -91.85
+ },
+ {
+  "id": "1309",
+  "name": "Timberscar Dell",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q2",
+  "continent": "outlands",
+  "y": -302.29
+ },
+ {
+  "id": "1310",
+  "name": "Giantweald Copse",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q4",
+  "continent": "outlands",
+  "y": -110.52
+ },
+ {
+  "id": "1311",
+  "name": "Watchwood Precipice",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q1",
+  "continent": "outlands",
+  "y": -49.64
+ },
+ {
+  "id": "1312",
+  "name": "Deadpine Forest",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q6",
+  "continent": "outlands",
+  "y": -219.63
+ },
+ {
+  "id": "1313",
+  "name": "Hightree Steep",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q1",
+  "continent": "outlands",
+  "y": -50.06
+ },
+ {
+  "id": "1314",
+  "name": "Southgrove Escarp",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q2",
+  "continent": "outlands",
+  "y": 76.01
+ },
+ {
+  "id": "1315",
+  "name": "Watchwood Grove",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q1",
+  "continent": "outlands",
+  "y": -26.3
+ },
+ {
+  "id": "1316",
+  "name": "Hightree Lake",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q1",
+  "continent": "outlands",
+  "y": -56.78
+ },
+ {
+  "id": "1317",
+  "name": "Hightree Dale",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q1",
+  "continent": "outlands",
+  "y": -19.3
+ },
+ {
+  "id": "1318",
+  "name": "Rivercopse Crossing",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q5",
+  "continent": "outlands",
+  "y": -87.11
+ },
+ {
+  "id": "1319",
+  "name": "Hightree Strand",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q1",
+  "continent": "outlands",
+  "y": -22.27
+ },
+ {
+  "id": "1320",
+  "name": "Hightree Glade",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q1",
+  "continent": "outlands",
+  "y": 7.21
+ },
+ {
+  "id": "1321",
+  "name": "Driftwood Vale",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q5",
+  "continent": "outlands",
+  "y": -214.39
+ },
+ {
+  "id": "1322",
+  "name": "Hightree Enclave",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q1",
+  "continent": "outlands",
+  "y": 15.7
+ },
+ {
+  "id": "1323",
+  "name": "Westweald Thicket",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q2",
+  "continent": "outlands",
+  "y": -176.1
+ },
+ {
+  "id": "1324",
+  "name": "Greenhollow Vale",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q3",
+  "continent": "outlands",
+  "y": -102.18
+ },
+ {
+  "id": "1325",
+  "name": "Timbertop Dale",
+  "tier": 6,
+  "band": "black",
+  "quality": "Q1",
+  "continent": "outlands",
+  "y": -381.34
+ },
+ {
+  "id": "1326",
+  "name": "Timberslope Dell",
+  "tier": 6,
+  "band": "black",
+  "quality": "Q2",
+  "continent": "outlands",
+  "y": -202.16
+ },
+ {
+  "id": "1327",
+  "name": "Deepwood Gorge",
+  "tier": 6,
+  "band": "black",
+  "quality": "Q2",
+  "continent": "outlands",
+  "y": -234.19
+ },
+ {
+  "id": "1328",
+  "name": "Giantweald Woods",
+  "tier": 6,
+  "band": "black",
+  "quality": "Q3",
+  "continent": "outlands",
+  "y": -109.04
+ },
+ {
+  "id": "1329",
+  "name": "Watchwood Lakeside",
+  "tier": 6,
+  "band": "black",
+  "quality": "Q2",
+  "continent": "outlands",
+  "y": -56.57
+ },
+ {
+  "id": "1330",
+  "name": "Watchwood Bluffs",
+  "tier": 6,
+  "band": "black",
+  "quality": "Q1",
+  "continent": "outlands",
+  "y": -34.08
+ },
+ {
+  "id": "1331",
+  "name": "Giantweald Roots",
+  "tier": 6,
+  "band": "black",
+  "quality": "Q4",
+  "continent": "outlands",
+  "y": -103.8
+ },
+ {
+  "id": "1332",
+  "name": "Hightree Pass",
+  "tier": 6,
+  "band": "black",
+  "quality": "Q1",
+  "continent": "outlands",
+  "y": -62.86
+ },
+ {
+  "id": "1333",
+  "name": "Hightree Borderlands",
+  "tier": 6,
+  "band": "black",
+  "quality": "Q2",
+  "continent": "outlands",
+  "y": -47.8
+ },
+ {
+  "id": "1334",
+  "name": "Driftwood Glen",
+  "tier": 6,
+  "band": "black",
+  "quality": "Q4",
+  "continent": "outlands",
+  "y": -232.14
+ },
+ {
+  "id": "1335",
+  "name": "Hightree Levee",
+  "tier": 6,
+  "band": "black",
+  "quality": "Q1",
+  "continent": "outlands",
+  "y": -7.85
+ },
+ {
+  "id": "1336",
+  "name": "Hightree Cliffs",
+  "tier": 6,
+  "band": "black",
+  "quality": "Q1",
+  "continent": "outlands",
+  "y": 28
+ },
+ {
+  "id": "1337",
+  "name": "Southgrove Copse",
+  "tier": 6,
+  "band": "black",
+  "quality": "Q2",
+  "continent": "outlands",
+  "y": 58.83
+ },
+ {
+  "id": "1338",
+  "name": "Timbertop Wood",
+  "tier": 7,
+  "band": "black",
+  "quality": "Q1",
+  "continent": "outlands",
+  "y": -393.36
+ },
+ {
+  "id": "1339",
+  "name": "Timberslope Grove",
+  "tier": 7,
+  "band": "black",
+  "quality": "Q2",
+  "continent": "outlands",
+  "y": -189.86
+ },
+ {
+  "id": "1340",
+  "name": "Deepwood Pines",
+  "tier": 7,
+  "band": "black",
+  "quality": "Q2",
+  "continent": "outlands",
+  "y": -218.28
+ },
+ {
+  "id": "1341",
+  "name": "Giantweald Edge",
+  "tier": 7,
+  "band": "black",
+  "quality": "Q2",
+  "continent": "outlands",
+  "y": -115.68
+ },
+ {
+  "id": "1342",
+  "name": "Timberscar Copse",
+  "tier": 7,
+  "band": "black",
+  "quality": "Q2",
+  "continent": "outlands",
+  "y": -330.45
+ },
+ {
+  "id": "1343",
+  "name": "Deepwood Copse",
+  "tier": 7,
+  "band": "black",
+  "quality": "Q4",
+  "continent": "outlands",
+  "y": -216.37
+ },
+ {
+  "id": "1344",
+  "name": "Giantweald Glade",
+  "tier": 7,
+  "band": "black",
+  "quality": "Q2",
+  "continent": "outlands",
+  "y": -91.57
+ },
+ {
+  "id": "1345",
+  "name": "Hightree Isle",
+  "tier": 7,
+  "band": "black",
+  "quality": "Q1",
+  "continent": "outlands",
+  "y": -13.35
+ },
+ {
+  "id": "1346",
+  "name": "Rivercopse Curve",
+  "tier": 7,
+  "band": "black",
+  "quality": "Q4",
+  "continent": "outlands",
+  "y": -75.02
+ },
+ {
+  "id": "1347",
+  "name": "Hightree Hillock",
+  "tier": 7,
+  "band": "black",
+  "quality": "Q1",
+  "continent": "outlands",
+  "y": -40.71
+ },
+ {
+  "id": "1348",
+  "name": "Driftwood Hollow",
+  "tier": 7,
+  "band": "black",
+  "quality": "Q5",
+  "continent": "outlands",
+  "y": -199.76
+ },
+ {
+  "id": "1349",
+  "name": "Rivercopse Path",
+  "tier": 7,
+  "band": "black",
+  "quality": "Q5",
+  "continent": "outlands",
+  "y": -76.58
+ },
+ {
+  "id": "1350",
+  "name": "Southgrove Thicket",
+  "tier": 7,
+  "band": "black",
+  "quality": "Q2",
+  "continent": "outlands",
+  "y": 49.57
+ },
+ {
+  "id": "1351",
+  "name": "Westweald Shore",
+  "tier": 7,
+  "band": "black",
+  "quality": "Q2",
+  "continent": "outlands",
+  "y": -193.77
+ },
+ {
+  "id": "1352",
+  "name": "Greenhollow Copse",
+  "tier": 7,
+  "band": "black",
+  "quality": "Q2",
+  "continent": "outlands",
+  "y": -95.67
+ },
+ {
+  "id": "1353",
+  "name": "Timbertop Escarp",
+  "tier": 8,
+  "band": "black",
+  "quality": "Q1",
+  "continent": "outlands",
+  "y": -372.43
+ },
+ {
+  "id": "1354",
+  "name": "Timberslope Bridge",
+  "tier": 8,
+  "band": "black",
+  "quality": "Q2",
+  "continent": "outlands",
+  "y": -173.88
+ },
+ {
+  "id": "1355",
+  "name": "Greenshore Bay",
+  "tier": 8,
+  "band": "black",
+  "quality": "Q2",
+  "continent": "outlands",
+  "y": -79.55
+ },
+ {
+  "id": "1356",
+  "name": "Eye of the Forest",
+  "tier": 8,
+  "band": "black",
+  "quality": "Q4",
+  "continent": "outlands",
+  "y": -130.67
+ },
+ {
+  "id": "1357",
+  "name": "Eldersleep",
+  "tier": 8,
+  "band": "black",
+  "quality": "Q6",
+  "continent": "outlands",
+  "y": -206.14
+ },
+ {
+  "id": "1358",
+  "name": "Darkbough Snag",
+  "tier": 8,
+  "band": "black",
+  "quality": "Q6",
+  "continent": "outlands",
+  "y": -160.44
+ },
+ {
+  "id": "1359",
+  "name": "Rivercopse Fount",
+  "tier": 8,
+  "band": "black",
+  "quality": "Q5",
+  "continent": "outlands",
+  "y": -103.45
+ },
+ {
+  "id": "2301",
+  "name": "Bridgewatch Portal",
+  "tier": 1,
+  "band": "city",
+  "quality": null,
+  "continent": "outlands",
+  "y": 32.88
+ },
+ {
+  "id": "2305",
+  "name": "Northstrand Dunes",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q1",
+  "continent": "outlands",
+  "y": -408
+ },
+ {
+  "id": "2306",
+  "name": "Swiftsands Plain",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q1",
+  "continent": "outlands",
+  "y": -171.97
+ },
+ {
+  "id": "2307",
+  "name": "Skysand Plateau",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q3",
+  "continent": "outlands",
+  "y": -303.21
+ },
+ {
+  "id": "2308",
+  "name": "Drybasin Riverbed",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q3",
+  "continent": "outlands",
+  "y": -147.57
+ },
+ {
+  "id": "2309",
+  "name": "Slakesands Canyon",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q2",
+  "continent": "outlands",
+  "y": -47.83
+ },
+ {
+  "id": "2310",
+  "name": "Sunfang Ravine",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q5",
+  "continent": "outlands",
+  "y": -91.36
+ },
+ {
+  "id": "2311",
+  "name": "Thirstwater Steppe",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q2",
+  "continent": "outlands",
+  "y": 7.21
+ },
+ {
+  "id": "2312",
+  "name": "Sandmount Strand",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q2",
+  "continent": "outlands",
+  "y": -211.7
+ },
+ {
+  "id": "2313",
+  "name": "Dryvein Riverbed",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q4",
+  "continent": "outlands",
+  "y": -26.73
+ },
+ {
+  "id": "2314",
+  "name": "Bleachskull Steppe",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q2",
+  "continent": "outlands",
+  "y": -166.95
+ },
+ {
+  "id": "2315",
+  "name": "Dryvein Cross",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q3",
+  "continent": "outlands",
+  "y": -21.74
+ },
+ {
+  "id": "2316",
+  "name": "Sunstrand Shoal",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q3",
+  "continent": "outlands",
+  "y": 38.28
+ },
+ {
+  "id": "2317",
+  "name": "Sunstrand Delta",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q1",
+  "continent": "outlands",
+  "y": 64.6
+ },
+ {
+  "id": "2318",
+  "name": "Sandmount Esker",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q2",
+  "continent": "outlands",
+  "y": -188
+ },
+ {
+  "id": "2319",
+  "name": "Dryvein Plain",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q2",
+  "continent": "outlands",
+  "y": -1.34
+ },
+ {
+  "id": "2320",
+  "name": "Farshore Esker",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q3",
+  "continent": "outlands",
+  "y": -36.26
+ },
+ {
+  "id": "2321",
+  "name": "Sandrift Steppe",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q1",
+  "continent": "outlands",
+  "y": 16.4
+ },
+ {
+  "id": "2322",
+  "name": "Sandrift Prairie",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q1",
+  "continent": "outlands",
+  "y": 20.79
+ },
+ {
+  "id": "2323",
+  "name": "Sandrift Coast",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q1",
+  "continent": "outlands",
+  "y": 45.96
+ },
+ {
+  "id": "2324",
+  "name": "Sandrift Shore",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q1",
+  "continent": "outlands",
+  "y": 58.34
+ },
+ {
+  "id": "2325",
+  "name": "Farshore Bay",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q1",
+  "continent": "outlands",
+  "y": 33.78
+ },
+ {
+  "id": "2326",
+  "name": "Northstrand Beach",
+  "tier": 6,
+  "band": "black",
+  "quality": "Q1",
+  "continent": "outlands",
+  "y": -398.1
+ },
+ {
+  "id": "2327",
+  "name": "Drytop Riverbed",
+  "tier": 6,
+  "band": "black",
+  "quality": "Q2",
+  "continent": "outlands",
+  "y": -364.93
+ },
+ {
+  "id": "2328",
+  "name": "Drytop Pillars",
+  "tier": 6,
+  "band": "black",
+  "quality": "Q2",
+  "continent": "outlands",
+  "y": -352.21
+ },
+ {
+  "id": "2329",
+  "name": "Thirstwater Waste",
+  "tier": 6,
+  "band": "black",
+  "quality": "Q2",
+  "continent": "outlands",
+  "y": -15.63
+ },
+ {
+  "id": "2330",
+  "name": "Sunfang Approach",
+  "tier": 6,
+  "band": "black",
+  "quality": "Q5",
+  "continent": "outlands",
+  "y": -75.24
+ },
+ {
+  "id": "2331",
+  "name": "Parchsand Cliffs",
+  "tier": 6,
+  "band": "black",
+  "quality": "Q4",
+  "continent": "outlands",
+  "y": -126.15
+ },
+ {
+  "id": "2332",
+  "name": "Dryvein Steppe",
+  "tier": 6,
+  "band": "black",
+  "quality": "Q4",
+  "continent": "outlands",
+  "y": -18.81
+ },
+ {
+  "id": "2333",
+  "name": "Bleachskull Desert",
+  "tier": 6,
+  "band": "black",
+  "quality": "Q2",
+  "continent": "outlands",
+  "y": -148.63
+ },
+ {
+  "id": "2334",
+  "name": "Dryvein Oasis",
+  "tier": 6,
+  "band": "black",
+  "quality": "Q2",
+  "continent": "outlands",
+  "y": -21
+ },
+ {
+  "id": "2335",
+  "name": "Sunstrand Dunes",
+  "tier": 6,
+  "band": "black",
+  "quality": "Q1",
+  "continent": "outlands",
+  "y": 77.12
+ },
+ {
+  "id": "2336",
+  "name": "Farshore Heath",
+  "tier": 6,
+  "band": "black",
+  "quality": "Q2",
+  "continent": "outlands",
+  "y": -22.63
+ },
+ {
+  "id": "2337",
+  "name": "Sandrift Expanse",
+  "tier": 6,
+  "band": "black",
+  "quality": "Q1",
+  "continent": "outlands",
+  "y": 35.7
+ },
+ {
+  "id": "2338",
+  "name": "Farshore Lagoon",
+  "tier": 6,
+  "band": "black",
+  "quality": "Q2",
+  "continent": "outlands",
+  "y": -3.68
+ },
+ {
+  "id": "2339",
+  "name": "Swiftsands Basin",
+  "tier": 7,
+  "band": "black",
+  "quality": "Q1",
+  "continent": "outlands",
+  "y": -181.02
+ },
+ {
+  "id": "2340",
+  "name": "Skysand Ridge",
+  "tier": 7,
+  "band": "black",
+  "quality": "Q4",
+  "continent": "outlands",
+  "y": -287.01
+ },
+ {
+  "id": "2341",
+  "name": "Drybasin Oasis",
+  "tier": 7,
+  "band": "black",
+  "quality": "Q3",
+  "continent": "outlands",
+  "y": -133.29
+ },
+ {
+  "id": "2342",
+  "name": "Slakesands Mesa",
+  "tier": 7,
+  "band": "black",
+  "quality": "Q2",
+  "continent": "outlands",
+  "y": -48.99
+ },
+ {
+  "id": "2343",
+  "name": "Sunfang Cliffs",
+  "tier": 7,
+  "band": "black",
+  "quality": "Q6",
+  "continent": "outlands",
+  "y": -132.87
+ },
+ {
+  "id": "2344",
+  "name": "Sunfang Wasteland",
+  "tier": 7,
+  "band": "black",
+  "quality": "Q6",
+  "continent": "outlands",
+  "y": -116.46
+ },
+ {
+  "id": "2345",
+  "name": "Dryvein End",
+  "tier": 7,
+  "band": "black",
+  "quality": "Q5",
+  "continent": "outlands",
+  "y": -51.27
+ },
+ {
+  "id": "2346",
+  "name": "Thirstwater Gully",
+  "tier": 7,
+  "band": "black",
+  "quality": "Q2",
+  "continent": "outlands",
+  "y": -6.01
+ },
+ {
+  "id": "2347",
+  "name": "Dryvein Confluence",
+  "tier": 7,
+  "band": "black",
+  "quality": "Q4",
+  "continent": "outlands",
+  "y": -46.17
+ },
+ {
+  "id": "2348",
+  "name": "Sunstrand Quicksands",
+  "tier": 7,
+  "band": "black",
+  "quality": "Q2",
+  "continent": "outlands",
+  "y": 60.25
+ },
+ {
+  "id": "2349",
+  "name": "Sandmount Desert",
+  "tier": 7,
+  "band": "black",
+  "quality": "Q2",
+  "continent": "outlands",
+  "y": -175.43
+ },
+ {
+  "id": "2350",
+  "name": "Sandrift Dunes",
+  "tier": 7,
+  "band": "black",
+  "quality": "Q1",
+  "continent": "outlands",
+  "y": 7.01
+ },
+ {
+  "id": "2351",
+  "name": "Farshore Drylands",
+  "tier": 7,
+  "band": "black",
+  "quality": "Q3",
+  "continent": "outlands",
+  "y": -27.51
+ },
+ {
+  "id": "2352",
+  "name": "Sandrift Fringe",
+  "tier": 7,
+  "band": "black",
+  "quality": "Q1",
+  "continent": "outlands",
+  "y": 58.73
+ },
+ {
+  "id": "2353",
+  "name": "Farshore Cape",
+  "tier": 7,
+  "band": "black",
+  "quality": "Q2",
+  "continent": "outlands",
+  "y": 8.98
+ },
+ {
+  "id": "2354",
+  "name": "Swiftsands Chaparral",
+  "tier": 8,
+  "band": "black",
+  "quality": "Q2",
+  "continent": "outlands",
+  "y": -166.24
+ },
+ {
+  "id": "2355",
+  "name": "Citadel of Ash",
+  "tier": 8,
+  "band": "black",
+  "quality": "Q3",
+  "continent": "outlands",
+  "y": -298.47
+ },
+ {
+  "id": "2356",
+  "name": "Wailing Bulwark",
+  "tier": 8,
+  "band": "black",
+  "quality": "Q6",
+  "continent": "outlands",
+  "y": -104.16
+ },
+ {
+  "id": "2357",
+  "name": "Sunfang Dawn",
+  "tier": 8,
+  "band": "black",
+  "quality": "Q5",
+  "continent": "outlands",
+  "y": -87.18
+ },
+ {
+  "id": "2358",
+  "name": "Sandmount Ascent",
+  "tier": 8,
+  "band": "black",
+  "quality": "Q2",
+  "continent": "outlands",
+  "y": -216.45
+ },
+ {
+  "id": "2359",
+  "name": "Parchsand Drought",
+  "tier": 8,
+  "band": "black",
+  "quality": "Q5",
+  "continent": "outlands",
+  "y": -109.55
+ },
+ {
+  "id": "2360",
+  "name": "Daemonium Keep",
+  "tier": 8,
+  "band": "black",
+  "quality": "Q3",
+  "continent": "outlands",
+  "y": -6.58
+ },
+ {
+  "id": "3301",
+  "name": "Martlock Portal",
+  "tier": 1,
+  "band": "city",
+  "quality": null,
+  "continent": "outlands",
+  "y": -132.55
+ },
+ {
+  "id": "3305",
+  "name": "Flatrock Cliffs",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q2",
+  "continent": "outlands",
+  "y": -98.85
+ },
+ {
+  "id": "3306",
+  "name": "Murdergulch Cross",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q4",
+  "continent": "outlands",
+  "y": -243.95
+ },
+ {
+  "id": "3307",
+  "name": "Murdergulch Gap",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q6",
+  "continent": "outlands",
+  "y": -219.91
+ },
+ {
+  "id": "3308",
+  "name": "Razorrock Passage",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q5",
+  "continent": "outlands",
+  "y": -176.88
+ },
+ {
+  "id": "3309",
+  "name": "Braemore Upland",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q2",
+  "continent": "outlands",
+  "y": -241.05
+ },
+ {
+  "id": "3310",
+  "name": "Razorrock Valley",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q5",
+  "continent": "outlands",
+  "y": -123.25
+ },
+ {
+  "id": "3311",
+  "name": "Highstone Meadow",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q4",
+  "continent": "outlands",
+  "y": -156.55
+ },
+ {
+  "id": "3312",
+  "name": "Battlebrae Plain",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q5",
+  "continent": "outlands",
+  "y": -86.9
+ },
+ {
+  "id": "3313",
+  "name": "Battlebrae Lake",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q4",
+  "continent": "outlands",
+  "y": -60.53
+ },
+ {
+  "id": "3314",
+  "name": "Stonemouth Northbluff",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q2",
+  "continent": "outlands",
+  "y": 24.82
+ },
+ {
+  "id": "3315",
+  "name": "Highstone Plains",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q3",
+  "continent": "outlands",
+  "y": -141.92
+ },
+ {
+  "id": "3316",
+  "name": "Battlebrae Flatland",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q4",
+  "continent": "outlands",
+  "y": -85.91
+ },
+ {
+  "id": "3317",
+  "name": "Battlebrae Peaks",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q4",
+  "continent": "outlands",
+  "y": -53.39
+ },
+ {
+  "id": "3318",
+  "name": "Windgrass Border",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q1",
+  "continent": "outlands",
+  "y": -150.47
+ },
+ {
+  "id": "3319",
+  "name": "Highstone Grassland",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q2",
+  "continent": "outlands",
+  "y": -129.61
+ },
+ {
+  "id": "3320",
+  "name": "Windgrass Gully",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q1",
+  "continent": "outlands",
+  "y": -152.1
+ },
+ {
+  "id": "3321",
+  "name": "Windgrass Rill",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q1",
+  "continent": "outlands",
+  "y": -127.28
+ },
+ {
+  "id": "3322",
+  "name": "Windgrass Precipice",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q1",
+  "continent": "outlands",
+  "y": -146.37
+ },
+ {
+  "id": "3323",
+  "name": "Gravemound Brim",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q2",
+  "continent": "outlands",
+  "y": -62.79
+ },
+ {
+  "id": "3324",
+  "name": "Gravemound Hills",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q3",
+  "continent": "outlands",
+  "y": -70.15
+ },
+ {
+  "id": "3325",
+  "name": "Stonelake Fields",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q1",
+  "continent": "outlands",
+  "y": 3.75
+ },
+ {
+  "id": "3326",
+  "name": "Shaleheath Hills",
+  "tier": 6,
+  "band": "black",
+  "quality": "Q2",
+  "continent": "outlands",
+  "y": -352.56
+ },
+ {
+  "id": "3327",
+  "name": "Skylake Bridge",
+  "tier": 6,
+  "band": "black",
+  "quality": "Q3",
+  "continent": "outlands",
+  "y": -163.84
+ },
+ {
+  "id": "3328",
+  "name": "Flatrock Plateau",
+  "tier": 6,
+  "band": "black",
+  "quality": "Q2",
+  "continent": "outlands",
+  "y": -89.31
+ },
+ {
+  "id": "3329",
+  "name": "Thunderrock Rapids",
+  "tier": 6,
+  "band": "black",
+  "quality": "Q2",
+  "continent": "outlands",
+  "y": -77.17
+ },
+ {
+  "id": "3330",
+  "name": "Razorrock Ravine",
+  "tier": 6,
+  "band": "black",
+  "quality": "Q6",
+  "continent": "outlands",
+  "y": -103.94
+ },
+ {
+  "id": "3331",
+  "name": "Braemore Lowland",
+  "tier": 6,
+  "band": "black",
+  "quality": "Q3",
+  "continent": "outlands",
+  "y": -238.51
+ },
+ {
+  "id": "3332",
+  "name": "Razorrock Edge",
+  "tier": 6,
+  "band": "black",
+  "quality": "Q5",
+  "continent": "outlands",
+  "y": -151.75
+ },
+ {
+  "id": "3333",
+  "name": "Windgrass Fields",
+  "tier": 6,
+  "band": "black",
+  "quality": "Q1",
+  "continent": "outlands",
+  "y": -138.59
+ },
+ {
+  "id": "3334",
+  "name": "Windgrass Coast",
+  "tier": 6,
+  "band": "black",
+  "quality": "Q1",
+  "continent": "outlands",
+  "y": -159.31
+ },
+ {
+  "id": "3335",
+  "name": "Stonemouth Bay",
+  "tier": 6,
+  "band": "black",
+  "quality": "Q2",
+  "continent": "outlands",
+  "y": 6.17
+ },
+ {
+  "id": "3336",
+  "name": "Stonelake Hillock",
+  "tier": 6,
+  "band": "black",
+  "quality": "Q2",
+  "continent": "outlands",
+  "y": -11.1
+ },
+ {
+  "id": "3337",
+  "name": "Gravemound Slope",
+  "tier": 6,
+  "band": "black",
+  "quality": "Q2",
+  "continent": "outlands",
+  "y": -81.46
+ },
+ {
+  "id": "3338",
+  "name": "Shaleheath Steep",
+  "tier": 7,
+  "band": "black",
+  "quality": "Q3",
+  "continent": "outlands",
+  "y": -340.27
+ },
+ {
+  "id": "3339",
+  "name": "Skylake Hinterlands",
+  "tier": 7,
+  "band": "black",
+  "quality": "Q4",
+  "continent": "outlands",
+  "y": -150.97
+ },
+ {
+  "id": "3340",
+  "name": "Thunderrock Ascent",
+  "tier": 7,
+  "band": "black",
+  "quality": "Q6",
+  "continent": "outlands",
+  "y": -130.11
+ },
+ {
+  "id": "3341",
+  "name": "Thunderrock Upland",
+  "tier": 7,
+  "band": "black",
+  "quality": "Q4",
+  "continent": "outlands",
+  "y": -95.46
+ },
+ {
+  "id": "3342",
+  "name": "Murdergulch Trail",
+  "tier": 7,
+  "band": "black",
+  "quality": "Q4",
+  "continent": "outlands",
+  "y": -230.94
+ },
+ {
+  "id": "3343",
+  "name": "Razorrock Chasm",
+  "tier": 7,
+  "band": "black",
+  "quality": "Q6",
+  "continent": "outlands",
+  "y": -136.75
+ },
+ {
+  "id": "3344",
+  "name": "Razorrock Verge",
+  "tier": 7,
+  "band": "black",
+  "quality": "Q5",
+  "continent": "outlands",
+  "y": -162.42
+ },
+ {
+  "id": "3345",
+  "name": "Razorrock Bank",
+  "tier": 7,
+  "band": "black",
+  "quality": "Q5",
+  "continent": "outlands",
+  "y": -110.03
+ },
+ {
+  "id": "3346",
+  "name": "Highstone Mound",
+  "tier": 7,
+  "band": "black",
+  "quality": "Q3",
+  "continent": "outlands",
+  "y": -180.67
+ },
+ {
+  "id": "3347",
+  "name": "Highstone Plateau",
+  "tier": 7,
+  "band": "black",
+  "quality": "Q3",
+  "continent": "outlands",
+  "y": -161.5
+ },
+ {
+  "id": "3348",
+  "name": "Battlebrae Grassland",
+  "tier": 7,
+  "band": "black",
+  "quality": "Q5",
+  "continent": "outlands",
+  "y": -73.11
+ },
+ {
+  "id": "3349",
+  "name": "Battlebrae Meadow",
+  "tier": 7,
+  "band": "black",
+  "quality": "Q4",
+  "continent": "outlands",
+  "y": -75.29
+ },
+ {
+  "id": "3350",
+  "name": "Windgrass Terrace",
+  "tier": 7,
+  "band": "black",
+  "quality": "Q1",
+  "continent": "outlands",
+  "y": -110.31
+ },
+ {
+  "id": "3351",
+  "name": "Gravemound Knoll",
+  "tier": 7,
+  "band": "black",
+  "quality": "Q3",
+  "continent": "outlands",
+  "y": -67.32
+ },
+ {
+  "id": "3352",
+  "name": "Gravemound Cliffs",
+  "tier": 7,
+  "band": "black",
+  "quality": "Q2",
+  "continent": "outlands",
+  "y": -50.91
+ },
+ {
+  "id": "3353",
+  "name": "Thunderrock Draw",
+  "tier": 8,
+  "band": "black",
+  "quality": "Q6",
+  "continent": "outlands",
+  "y": -131.45
+ },
+ {
+  "id": "3354",
+  "name": "Murdergulch Divide",
+  "tier": 8,
+  "band": "black",
+  "quality": "Q5",
+  "continent": "outlands",
+  "y": -238.93
+ },
+ {
+  "id": "3355",
+  "name": "Murdergulch Ravine",
+  "tier": 8,
+  "band": "black",
+  "quality": "Q6",
+  "continent": "outlands",
+  "y": -197.57
+ },
+ {
+  "id": "3356",
+  "name": "Razorrock Gulch",
+  "tier": 8,
+  "band": "black",
+  "quality": "Q6",
+  "continent": "outlands",
+  "y": -113.7
+ },
+ {
+  "id": "3357",
+  "name": "Highstone Loch",
+  "tier": 8,
+  "band": "black",
+  "quality": "Q4",
+  "continent": "outlands",
+  "y": -114.48
+ },
+ {
+  "id": "3358",
+  "name": "Stonemouth Southbluff",
+  "tier": 8,
+  "band": "black",
+  "quality": "Q3",
+  "continent": "outlands",
+  "y": 41.21
+ },
+ {
+  "id": "3359",
+  "name": "Redtree Enclave",
+  "tier": 8,
+  "band": "black",
+  "quality": "Q2",
+  "continent": "outlands",
+  "y": -22.77
+ },
+ {
+  "id": "4300",
+  "name": "Arthur's Rest",
+  "tier": 1,
+  "band": "city",
+  "quality": null,
+  "continent": "outlands",
+  "y": -65.62
+ },
+ {
+  "id": "4301",
+  "name": "Fort Sterling Portal",
+  "tier": 1,
+  "band": "city",
+  "quality": null,
+  "continent": "outlands",
+  "y": -271.68
+ },
+ {
+  "id": "4305",
+  "name": "Whitebank Descent",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q1",
+  "continent": "outlands",
+  "y": -297.76
+ },
+ {
+  "id": "4306",
+  "name": "Frostpeak Vista",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q1",
+  "continent": "outlands",
+  "y": -255.31
+ },
+ {
+  "id": "4307",
+  "name": "Everwinter Crossing",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q2",
+  "continent": "outlands",
+  "y": -300.45
+ },
+ {
+  "id": "4308",
+  "name": "Whitebank Stream",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q1",
+  "continent": "outlands",
+  "y": -272.8
+ },
+ {
+  "id": "4309",
+  "name": "Whitebank Shore",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q1",
+  "continent": "outlands",
+  "y": -256.89
+ },
+ {
+  "id": "4310",
+  "name": "Everwinter Shores",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q2",
+  "continent": "outlands",
+  "y": -335.39
+ },
+ {
+  "id": "4311",
+  "name": "Whitebank Cross",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q1",
+  "continent": "outlands",
+  "y": -251.59
+ },
+ {
+  "id": "4312",
+  "name": "Glacierfall Passage",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q2",
+  "continent": "outlands",
+  "y": -251.45
+ },
+ {
+  "id": "4313",
+  "name": "Floatshoal Floe",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q3",
+  "continent": "outlands",
+  "y": -177.87
+ },
+ {
+  "id": "4314",
+  "name": "Avalanche Ravine",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q4",
+  "continent": "outlands",
+  "y": -201.72
+ },
+ {
+  "id": "4315",
+  "name": "Munten Rise",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q1",
+  "continent": "outlands",
+  "y": -64.13
+ },
+ {
+  "id": "4316",
+  "name": "Frostbite Chasm",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q2",
+  "continent": "outlands",
+  "y": -173.5
+ },
+ {
+  "id": "4317",
+  "name": "Whitepeak Ascent",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q4",
+  "continent": "outlands",
+  "y": -259.75
+ },
+ {
+  "id": "4318",
+  "name": "Iceburn Firth",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q6",
+  "continent": "outlands",
+  "y": -178.69
+ },
+ {
+  "id": "4319",
+  "name": "Flammog Fork",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q5",
+  "continent": "outlands",
+  "y": -120.84
+ },
+ {
+  "id": "4320",
+  "name": "Frostseep Ravine",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q2",
+  "continent": "outlands",
+  "y": -260.29
+ },
+ {
+  "id": "4321",
+  "name": "Everwinter Reach",
+  "tier": 5,
+  "band": "black",
+  "quality": "Q1",
+  "continent": "outlands",
+  "y": -358.36
+ },
+ {
+  "id": "4322",
+  "name": "Everwinter Peak",
+  "tier": 6,
+  "band": "black",
+  "quality": "Q3",
+  "continent": "outlands",
+  "y": -326.82
+ },
+ {
+  "id": "4323",
+  "name": "Everwinter Plain",
+  "tier": 6,
+  "band": "black",
+  "quality": "Q2",
+  "continent": "outlands",
+  "y": -310.84
+ },
+ {
+  "id": "4324",
+  "name": "Frostpeak Ascent",
+  "tier": 6,
+  "band": "black",
+  "quality": "Q1",
+  "continent": "outlands",
+  "y": -238.58
+ },
+ {
+  "id": "4325",
+  "name": "Everwinter Gorge",
+  "tier": 6,
+  "band": "black",
+  "quality": "Q3",
+  "continent": "outlands",
+  "y": -292.95
+ },
+ {
+  "id": "4326",
+  "name": "Whitebank Wall",
+  "tier": 6,
+  "band": "black",
+  "quality": "Q1",
+  "continent": "outlands",
+  "y": -265.09
+ },
+ {
+  "id": "4327",
+  "name": "Floatshoal Fissure",
+  "tier": 6,
+  "band": "black",
+  "quality": "Q2",
+  "continent": "outlands",
+  "y": -195.3
+ },
+ {
+  "id": "4328",
+  "name": "Iceburn Peaks",
+  "tier": 6,
+  "band": "black",
+  "quality": "Q4",
+  "continent": "outlands",
+  "y": -189.01
+ },
+ {
+  "id": "4329",
+  "name": "Glacierfall Canyon",
+  "tier": 6,
+  "band": "black",
+  "quality": "Q6",
+  "continent": "outlands",
+  "y": -227.69
+ },
+ {
+  "id": "4330",
+  "name": "Flammog Valley",
+  "tier": 6,
+  "band": "black",
+  "quality": "Q5",
+  "continent": "outlands",
+  "y": -125.86
+ },
+ {
+  "id": "4331",
+  "name": "Munten Tundra",
+  "tier": 6,
+  "band": "black",
+  "quality": "Q2",
+  "continent": "outlands",
+  "y": -76.16
+ },
+ {
+  "id": "4332",
+  "name": "Glacierbreak Summit",
+  "tier": 6,
+  "band": "black",
+  "quality": "Q1",
+  "continent": "outlands",
+  "y": 13.86
+ },
+ {
+  "id": "4333",
+  "name": "Firesink Caldera",
+  "tier": 6,
+  "band": "black",
+  "quality": "Q2",
+  "continent": "outlands",
+  "y": -34.68
+ },
+ {
+  "id": "4334",
+  "name": "Whitecliff Peak",
+  "tier": 6,
+  "band": "black",
+  "quality": "Q2",
+  "continent": "outlands",
+  "y": 26.73
+ },
+ {
+  "id": "4335",
+  "name": "Frostbite Mountain",
+  "tier": 6,
+  "band": "black",
+  "quality": "Q1",
+  "continent": "outlands",
+  "y": -164.54
+ },
+ {
+  "id": "4336",
+  "name": "Frostspring Passage",
+  "tier": 6,
+  "band": "black",
+  "quality": "Q2",
+  "continent": "outlands",
+  "y": 31.68
+ },
+ {
+  "id": "4337",
+  "name": "Everwinter Passage",
+  "tier": 7,
+  "band": "black",
+  "quality": "Q2",
+  "continent": "outlands",
+  "y": -339.06
+ },
+ {
+  "id": "4338",
+  "name": "Whitebank Ridge",
+  "tier": 7,
+  "band": "black",
+  "quality": "Q1",
+  "continent": "outlands",
+  "y": -282.56
+ },
+ {
+  "id": "4339",
+  "name": "Floatshoal Bight",
+  "tier": 7,
+  "band": "black",
+  "quality": "Q2",
+  "continent": "outlands",
+  "y": -193.61
+ },
+ {
+  "id": "4340",
+  "name": "Everwinter Expanse",
+  "tier": 7,
+  "band": "black",
+  "quality": "Q3",
+  "continent": "outlands",
+  "y": -323.76
+ },
+ {
+  "id": "4341",
+  "name": "Everwinter Gap",
+  "tier": 7,
+  "band": "black",
+  "quality": "Q4",
+  "continent": "outlands",
+  "y": -279.59
+ },
+ {
+  "id": "4342",
+  "name": "Iceburn Cliffs",
+  "tier": 7,
+  "band": "black",
+  "quality": "Q2",
+  "continent": "outlands",
+  "y": -205.91
+ },
+ {
+  "id": "4343",
+  "name": "Glacierfall Cross",
+  "tier": 7,
+  "band": "black",
+  "quality": "Q5",
+  "continent": "outlands",
+  "y": -243.46
+ },
+ {
+  "id": "4344",
+  "name": "Glacierfall Valley",
+  "tier": 7,
+  "band": "black",
+  "quality": "Q4",
+  "continent": "outlands",
+  "y": -230.73
+ },
+ {
+  "id": "4345",
+  "name": "Munten Fell",
+  "tier": 7,
+  "band": "black",
+  "quality": "Q2",
+  "continent": "outlands",
+  "y": -75.59
+ },
+ {
+  "id": "4346",
+  "name": "Iceburn Tundra",
+  "tier": 7,
+  "band": "black",
+  "quality": "Q6",
+  "continent": "outlands",
+  "y": -181.23
+ },
+ {
+  "id": "4347",
+  "name": "Frostseep Crevasse",
+  "tier": 7,
+  "band": "black",
+  "quality": "Q2",
+  "continent": "outlands",
+  "y": -274.03
+ },
+ {
+  "id": "4348",
+  "name": "Whitepeak Spring",
+  "tier": 7,
+  "band": "black",
+  "quality": "Q3",
+  "continent": "outlands",
+  "y": -278.03
+ },
+ {
+  "id": "4349",
+  "name": "Firesink Trench",
+  "tier": 7,
+  "band": "black",
+  "quality": "Q3",
+  "continent": "outlands",
+  "y": -24.46
+ },
+ {
+  "id": "4350",
+  "name": "Whitecliff Expanse",
+  "tier": 7,
+  "band": "black",
+  "quality": "Q2",
+  "continent": "outlands",
+  "y": 35.57
+ },
+ {
+  "id": "4351",
+  "name": "Frostspring Volcano",
+  "tier": 7,
+  "band": "black",
+  "quality": "Q3",
+  "continent": "outlands",
+  "y": 17.36
+ },
+ {
+  "id": "4352",
+  "name": "Whitewall Ridge",
+  "tier": 7,
+  "band": "black",
+  "quality": "Q4",
+  "continent": "outlands",
+  "y": -35.5
+ },
+ {
+  "id": "4353",
+  "name": "Everwinter Incline",
+  "tier": 8,
+  "band": "black",
+  "quality": "Q4",
+  "continent": "outlands",
+  "y": -318.55
+ },
+ {
+  "id": "4354",
+  "name": "Flammog Desolation",
+  "tier": 8,
+  "band": "black",
+  "quality": "Q4",
+  "continent": "outlands",
+  "y": -151.25
+ },
+ {
+  "id": "4355",
+  "name": "Glacierfall Pass",
+  "tier": 8,
+  "band": "black",
+  "quality": "Q5",
+  "continent": "outlands",
+  "y": -240.56
+ },
+ {
+  "id": "4356",
+  "name": "Glacierfall Fissure",
+  "tier": 8,
+  "band": "black",
+  "quality": "Q6",
+  "continent": "outlands",
+  "y": -203.51
+ },
+ {
+  "id": "4357",
+  "name": "Whitepeak Tundra",
+  "tier": 8,
+  "band": "black",
+  "quality": "Q3",
+  "continent": "outlands",
+  "y": -277.45
+ },
+ {
+  "id": "4358",
+  "name": "Avalanche Incline",
+  "tier": 8,
+  "band": "black",
+  "quality": "Q4",
+  "continent": "outlands",
+  "y": -185.56
+ },
+ {
+  "id": "4359",
+  "name": "Whitewall Pass",
+  "tier": 8,
+  "band": "black",
+  "quality": "Q4",
+  "continent": "outlands",
+  "y": -51.3
+ }
+]

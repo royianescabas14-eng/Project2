@@ -1,0 +1,420 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A tactical planning board for Albion Online zergs: place members, assign weapons, draw kite paths, plan regrids and collect sign-ups.">
+  <meta name="theme-color" content="#0c1317">
+  <title>Albion Zerg Board</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">
+          <span>AZ</span>
+        </div>
+        <div class="brand-copy">
+          <h1>Albion Zerg Board</h1>
+          <p>Place the zerg. Draw the kite. Plan the regrid.</p>
+        </div>
+      </div>
+
+      <nav class="tabs" aria-label="Sections" role="tablist">
+        <button class="tab is-active" type="button" role="tab" aria-selected="true" aria-controls="view-planner" data-tab="planner">Planner</button>
+        <button class="tab" type="button" role="tab" aria-selected="false" aria-controls="view-weapons" data-tab="weapons">Weapons</button>
+        <button class="tab" type="button" role="tab" aria-selected="false" aria-controls="view-regrid" data-tab="regrid">Regrid</button>
+        <button class="tab" type="button" role="tab" aria-selected="false" aria-controls="view-signup" data-tab="signup">Sign-ups</button>
+      </nav>
+
+      <div class="topbar-actions">
+        <button id="exportBtn" class="btn btn-ghost" type="button">Export</button>
+        <button id="importBtn" class="btn btn-ghost" type="button">Import</button>
+        <input id="importFile" type="file" accept="application/json,.json" hidden>
+      </div>
+    </header>
+
+    <main>
+      <section id="view-planner" class="view is-active" aria-labelledby="plannerHeading">
+        <h2 id="plannerHeading" class="sr-only">Zerg planner</h2>
+
+        <div class="planner-layout">
+          <aside class="panel roster-panel">
+            <div class="panel-heading">
+              <div>
+                <h2>Roster</h2>
+                <p id="rosterSummary">0 members &middot; 0 on map</p>
+              </div>
+              <button id="addMemberBtn" class="btn btn-primary" type="button">+ Add member</button>
+            </div>
+
+            <div id="rosterEmpty" class="empty-state">
+              <div class="empty-glyph" aria-hidden="true">⚔</div>
+              <h3>No zerg members yet</h3>
+              <p>Add a member, pick their weapon, then drag their token onto the map.</p>
+              <div class="empty-actions">
+                <button id="emptyAddMemberBtn" class="btn btn-primary" type="button">Add first member</button>
+                <button id="loadDemoBtn" class="btn btn-ghost" type="button">Load demo zerg</button>
+              </div>
+            </div>
+
+            <div id="rosterList" class="roster-list"></div>
+          </aside>
+
+          <section class="panel map-panel" aria-label="Tactical map">
+            <div class="map-toolbar">
+              <div class="map-title">
+                <h2>Albion tactical map</h2>
+                <p id="mapSubtitle">Drag a token to place it. Select a member to draw a kite path.</p>
+              </div>
+              <div class="map-controls">
+                <button id="zoomOutBtn" class="icon-btn" type="button" title="Zoom out" aria-label="Zoom out">−</button>
+                <span id="zoomLabel" class="zoom-label">100%</span>
+                <button id="zoomInBtn" class="icon-btn" type="button" title="Zoom in" aria-label="Zoom in">+</button>
+                <button id="resetViewBtn" class="btn btn-small btn-ghost" type="button" title="Reset zoom and scroll to the centre">Reset</button>
+                <button id="drawSelectedBtn" class="btn btn-small btn-primary" type="button" title="Select a member to draw their kite path" disabled>Draw path</button>
+              </div>
+            </div>
+
+            <div class="map-view-bar">
+              <div class="map-view-toggle" role="group" aria-label="Map view">
+                <button id="worldViewBtn" class="seg-btn" type="button" aria-pressed="false">World overview</button>
+                <button id="zoneViewBtn" class="seg-btn is-active" type="button" aria-pressed="true">Fight zone</button>
+              </div>
+              <button id="zonePickerBtn" class="zone-picker-btn" type="button" title="Choose a zone map">
+                <span id="zonePickerDot" class="zone-band-dot" data-band="black"></span>
+                <span class="zone-picker-copy">
+                  <strong id="zonePickerName">Wetgrave Bog</strong>
+                  <small id="zonePickerMeta">T5 · Black zone · Outlands</small>
+                </span>
+                <span class="chev" aria-hidden="true">⌄</span>
+              </button>
+              <span id="zoneCount" class="zone-count">414 zone maps</span>
+            </div>
+
+            <div id="drawBanner" class="draw-banner" hidden>
+              <div class="draw-banner-copy">
+                <strong id="drawBannerTitle">Drawing kite path</strong>
+                <span id="drawBannerHint">Click the map to add waypoints.</span>
+              </div>
+              <div class="draw-banner-actions">
+                <button id="undoPointBtn" class="btn btn-small" type="button">Undo point</button>
+                <button id="clearPointsBtn" class="btn btn-small" type="button">Clear</button>
+                <button id="cancelDrawBtn" class="btn btn-small btn-ghost" type="button">Cancel</button>
+                <button id="finishDrawBtn" class="btn btn-small btn-primary" type="button">Finish path</button>
+              </div>
+            </div>
+
+            <div id="mapViewport" class="map-viewport">
+              <div id="mapStage" class="map-stage is-zone">
+                <img id="mapImage" class="map-image" src="assets/zones/0305.webp" alt="Wetgrave Bog zone map" draggable="false">
+                <canvas id="mapCanvas" class="map-canvas" aria-hidden="true"></canvas>
+                <div class="map-region-label map-region-outlands">The Outlands</div>
+                <div class="map-region-label map-region-royal">Royal Continent</div>
+                <div id="zoneStageLabel" class="zone-stage-label" hidden>
+                  <span id="zoneStageBand" class="zone-stage-band" data-band="black"></span>
+                  <div>
+                    <strong id="zoneStageName">Wetgrave Bog</strong>
+                    <span id="zoneStageMeta">T5 · Black zone · Outlands</span>
+                  </div>
+                </div>
+                <div class="map-compass" aria-hidden="true">
+                  <span class="compass-n">N</span>
+                  <span class="compass-e">E</span>
+                  <span class="compass-s">S</span>
+                  <span class="compass-w">W</span>
+                  <span class="compass-ring"></span>
+                </div>
+                <div id="mapTokens" class="map-tokens"></div>
+              </div>
+            </div>
+
+            <div class="map-footer">
+              <div class="map-legend">
+                <span class="legend-item"><span class="legend-swatch legend-swatch-gold"></span> Select</span>
+                <span class="legend-item"><span class="legend-swatch legend-swatch-blue"></span> Kite path</span>
+                <span class="legend-item"><span class="legend-swatch legend-swatch-dashed"></span> Draft</span>
+                <span class="legend-item legend-hint">Each zone keeps its own token positions &amp; kite paths</span>
+              </div>
+              <div id="mapSelection" class="map-selection">Click a token or roster card to select a member.</div>
+            </div>
+          </section>
+        </div>
+      </section>
+
+      <section id="view-weapons" class="view" aria-labelledby="weaponsHeading">
+        <div class="page-heading">
+          <div>
+            <p class="eyebrow">Armory</p>
+            <h2 id="weaponsHeading">Weapon library</h2>
+            <p>Every Tier 8 weapon family, grouped by type. Icons are stored locally so the board works offline.</p>
+          </div>
+          <div id="weaponCount" class="stat-pill">0 weapon lines</div>
+        </div>
+
+        <div class="library-toolbar">
+          <label class="search-box">
+            <span class="sr-only">Search weapons</span>
+            <input id="librarySearch" type="search" placeholder="Search weapons, types or item IDs…" autocomplete="off">
+          </label>
+          <div id="libraryFilters" class="chips" role="group" aria-label="Weapon category filter">
+            <button class="chip is-active" type="button" data-filter="All">All</button>
+            <button class="chip" type="button" data-filter="Warrior Weapons">Warrior</button>
+            <button class="chip" type="button" data-filter="Hunter Weapons">Hunter</button>
+            <button class="chip" type="button" data-filter="Mage Weapons">Mage</button>
+          </div>
+        </div>
+
+        <div id="libraryGrid" class="library-grid"></div>
+      </section>
+
+      <section id="view-regrid" class="view" aria-labelledby="regridHeading">
+        <div class="page-heading">
+          <div>
+            <p class="eyebrow">Gear change</p>
+            <h2 id="regridHeading">Regrid planner</h2>
+            <p>Plan each member's next weapon, then apply the swap when the gear is ready.</p>
+          </div>
+          <div class="heading-actions">
+            <button id="applyAllRegridBtn" class="btn btn-primary" type="button">Apply all ready</button>
+            <button id="clearRegridBtn" class="btn btn-ghost" type="button">Clear plans</button>
+          </div>
+        </div>
+
+        <div id="regridEmpty" class="empty-state" hidden>
+          <div class="empty-glyph" aria-hidden="true">↻</div>
+          <h3>No members to regrid</h3>
+          <p>Add members on the Planner tab first, then return here to plan their new weapons.</p>
+        </div>
+
+        <div id="regridPanel" class="panel table-panel">
+          <div class="table-scroll">
+            <table class="regrid-table">
+              <thead>
+                <tr>
+                  <th scope="col">Member</th>
+                  <th scope="col">Current weapon</th>
+                  <th scope="col">New weapon</th>
+                  <th scope="col">Status</th>
+                  <th scope="col"><span class="sr-only">Actions</span></th>
+                </tr>
+              </thead>
+              <tbody id="regridBody"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="panel history-panel">
+          <div class="panel-heading compact-heading">
+            <div>
+              <h3>Applied regrids</h3>
+              <p>Recent swaps recorded on this board.</p>
+            </div>
+            <button id="clearHistoryBtn" class="btn btn-small btn-ghost" type="button">Clear history</button>
+          </div>
+          <div id="regridHistory" class="history-list"></div>
+        </div>
+      </section>
+
+      <section id="view-signup" class="view" aria-labelledby="signupHeading">
+        <div class="page-heading">
+          <div>
+            <p class="eyebrow">Rally point</p>
+            <h2 id="signupHeading">Sign-up sheet</h2>
+            <p>Collect availability, weapons and roles before the fight. Everything is stored in this browser.</p>
+          </div>
+          <div class="stat-pill" id="signupCount">0 sign-ups</div>
+        </div>
+
+        <div class="signup-layout">
+          <form id="signupForm" class="panel signup-form">
+            <h3>Add a sign-up</h3>
+
+            <label class="field">
+              <span>In-game name <b>*</b></span>
+              <input id="signupName" type="text" maxlength="40" placeholder="e.g. Aurelia" required autocomplete="off">
+            </label>
+
+            <div class="field">
+              <span>Weapon</span>
+              <button id="signupWeaponBtn" class="weapon-button" type="button">
+                <span class="weapon-button-empty">Pick a weapon</span>
+                <span class="chev" aria-hidden="true">⌄</span>
+              </button>
+            </div>
+
+            <div class="form-row">
+              <label class="field">
+                <span>Class</span>
+                <select id="signupClass"></select>
+              </label>
+              <label class="field">
+                <span>Task / role</span>
+                <input id="signupTask" type="text" list="taskOptions" placeholder="e.g. Bomb" autocomplete="off">
+              </label>
+            </div>
+
+            <label class="field">
+              <span>Availability</span>
+              <input id="signupAvailability" type="text" placeholder="e.g. Saturday 20:00 UTC" autocomplete="off">
+            </label>
+
+            <label class="field">
+              <span>Notes</span>
+              <textarea id="signupNotes" rows="3" placeholder="Mount, spec, comms, anything the planner should know…"></textarea>
+            </label>
+
+            <button class="btn btn-primary btn-block" type="submit">Add sign-up</button>
+            <p class="form-note">Saved in <code>localStorage</code>. Use Export / Import in the header to share the board.</p>
+          </form>
+
+          <div class="panel signup-sheet">
+            <div class="panel-heading compact-heading">
+              <div>
+                <h3>Sign-ups</h3>
+                <p id="signupSummary">0 players waiting</p>
+              </div>
+              <div class="heading-actions">
+                <button id="addAllSignupsBtn" class="btn btn-small" type="button">Add all to roster</button>
+                <button id="clearSignupsBtn" class="btn btn-small btn-ghost" type="button">Clear</button>
+              </div>
+            </div>
+            <div id="signupEmpty" class="empty-state small-empty">
+              <div class="empty-glyph" aria-hidden="true">✎</div>
+              <h3>No sign-ups yet</h3>
+              <p>Add players as they sign up, then pull them onto the roster with one click.</p>
+            </div>
+            <div id="signupList" class="signup-list"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>Albion Zerg Board &middot; unofficial fan tool &middot; data stays in your browser.</span>
+      <span>Weapon data: OpenAlbion / ao-bin-dumps. Map: All Things Albion. Icons: Albion render service.</span>
+    </footer>
+  </div>
+
+  <datalist id="taskOptions">
+    <option value="Engage"></option>
+    <option value="Peel"></option>
+    <option value="Bomb"></option>
+    <option value="Kite"></option>
+    <option value="Heal"></option>
+    <option value="Flank"></option>
+    <option value="Scout"></option>
+    <option value="Anchor"></option>
+    <option value="Other"></option>
+  </datalist>
+
+  <!-- Add member modal -->
+  <div id="memberModal" class="modal" hidden>
+    <div class="modal-backdrop" data-close="memberModal"></div>
+    <div class="modal-card modal-card-small" role="dialog" aria-modal="true" aria-labelledby="memberModalTitle">
+      <div class="modal-head">
+        <div>
+          <h2 id="memberModalTitle">Add zerg member</h2>
+          <p>You can pick their weapon after they are on the board.</p>
+        </div>
+        <button class="icon-btn" type="button" data-close="memberModal" aria-label="Close">×</button>
+      </div>
+      <form id="memberForm" class="modal-body">
+        <label class="field">
+          <span>Name <b>*</b></span>
+          <input id="newMemberName" type="text" maxlength="40" required placeholder="e.g. Bran" autocomplete="off">
+        </label>
+        <div class="form-row">
+          <label class="field">
+            <span>Class</span>
+            <select id="newMemberClass"></select>
+          </label>
+          <label class="field">
+            <span>Task / role</span>
+            <input id="newMemberTask" type="text" list="taskOptions" placeholder="e.g. Engage" autocomplete="off">
+          </label>
+        </div>
+        <div class="modal-foot">
+          <button class="btn btn-ghost" type="button" data-close="memberModal">Cancel</button>
+          <button class="btn btn-primary" type="submit">Add member</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Weapon picker modal -->
+  <div id="weaponModal" class="modal" hidden>
+    <div class="modal-backdrop" data-close="weaponModal"></div>
+    <div class="modal-card modal-card-wide" role="dialog" aria-modal="true" aria-labelledby="weaponModalTitle">
+      <div class="modal-head">
+        <div>
+          <h2 id="weaponModalTitle">Choose weapon</h2>
+          <p id="weaponModalSubtitle">Tier 8 weapon lines</p>
+        </div>
+        <button class="icon-btn" type="button" data-close="weaponModal" aria-label="Close">×</button>
+      </div>
+      <div class="weapon-modal-tools">
+        <label class="search-box">
+          <span class="sr-only">Search weapons</span>
+          <input id="weaponSearch" type="search" placeholder="Search weapons…" autocomplete="off">
+        </label>
+        <div id="weaponFilters" class="chips" role="group" aria-label="Weapon category filter">
+          <button class="chip is-active" type="button" data-filter="All">All</button>
+          <button class="chip" type="button" data-filter="Warrior Weapons">Warrior</button>
+          <button class="chip" type="button" data-filter="Hunter Weapons">Hunter</button>
+          <button class="chip" type="button" data-filter="Mage Weapons">Mage</button>
+        </div>
+      </div>
+      <div id="weaponPickerGrid" class="weapon-picker-grid"></div>
+      <div class="modal-foot modal-foot-sticky">
+        <button id="weaponClearBtn" class="btn btn-ghost" type="button">Clear weapon</button>
+        <button class="btn" type="button" data-close="weaponModal">Cancel</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="zoneModal" class="modal" hidden>
+    <div class="modal-backdrop" data-close="zoneModal"></div>
+    <div class="modal-card modal-card-wide" role="dialog" aria-modal="true" aria-labelledby="zoneModalTitle">
+      <div class="modal-head">
+        <div>
+          <h2 id="zoneModalTitle">Choose a fight zone</h2>
+          <p>Every open-world zone has its own tactical map. Pick the zone your zerg is fighting in.</p>
+        </div>
+        <button class="icon-btn" type="button" data-close="zoneModal" aria-label="Close">×</button>
+      </div>
+      <div class="zone-modal-tools">
+        <label class="search-box">
+          <span class="sr-only">Search zones</span>
+          <input id="zoneSearch" type="search" placeholder="Search zone name, tier or ID…" autocomplete="off">
+        </label>
+        <div id="zoneFilters" class="chips" role="group" aria-label="Zone filter">
+          <button class="chip is-active" type="button" data-zone-filter="All">All</button>
+          <button class="chip" type="button" data-zone-filter="outlands">Outlands</button>
+          <button class="chip" type="button" data-zone-filter="royal">Royal</button>
+          <button class="chip" type="button" data-zone-filter="black">Black</button>
+          <button class="chip" type="button" data-zone-filter="red">Red</button>
+          <button class="chip" type="button" data-zone-filter="yellow">Yellow</button>
+          <button class="chip" type="button" data-zone-filter="safe">Blue</button>
+        </div>
+      </div>
+      <div id="zoneList" class="zone-list"></div>
+      <div class="modal-foot modal-foot-sticky">
+        <button class="btn" type="button" data-close="zoneModal">Cancel</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <noscript>
+    <div class="noscript">This planner needs JavaScript enabled.</div>
+  </noscript>
+
+  <script src="data/weapons.js"></script>
+  <script src="data/zones.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

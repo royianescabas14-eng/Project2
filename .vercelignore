@@ -1,0 +1,18 @@
+# Local scratch files that are not part of the static site.
+albion-map-source.jpg
+ata-map.html
+ata-map.js
+ata-world-map.js
+ata-world-map-art.js
+map-source.png
+map-source.webp
+weapons_all.json
+weapons_t8.json
+zone-0201.webp
+zone-image-check.json
+zone-meta.json
+zone-outlands-candidates.json
+zone-royals.json
+zones-search.json
+scripts/
+README.md

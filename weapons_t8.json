@@ -1,0 +1,2792 @@
+[
+  {
+    "id": 30,
+    "name": "The Hand of Khor",
+    "tier": "8.0",
+    "item_power": 1100,
+    "identifier": "T8_2H_AXE",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_AXE@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 1,
+      "name": "Warrior Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 2,
+      "name": "Axe",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 31,
+    "name": "Elder's Battleaxe",
+    "tier": "8.0",
+    "item_power": 1100,
+    "identifier": "T8_MAIN_AXE",
+    "icon": "https://render.albiononline.com/v1/item/T8_MAIN_AXE@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 1,
+      "name": "Warrior Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 2,
+      "name": "Axe",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 32,
+    "name": "Elder's Halberd",
+    "tier": "8.0",
+    "item_power": 1100,
+    "identifier": "T8_2H_HALBERD",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_HALBERD@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 1,
+      "name": "Warrior Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 2,
+      "name": "Axe",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 33,
+    "name": "Elder's Carrioncaller",
+    "tier": "8.0",
+    "item_power": 1125,
+    "identifier": "T8_2H_HALBERD_MORGANA",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_HALBERD_MORGANA@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 1,
+      "name": "Warrior Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 2,
+      "name": "Axe",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 34,
+    "name": "Elder's Infernal Scythe",
+    "tier": "8.0",
+    "item_power": 1150,
+    "identifier": "T8_2H_SCYTHE_HELL",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_SCYTHE_HELL@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 1,
+      "name": "Warrior Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 2,
+      "name": "Axe",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 35,
+    "name": "Elder's Bear Paws",
+    "tier": "8.0",
+    "item_power": 1175,
+    "identifier": "T8_2H_DUALAXE_KEEPER",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_DUALAXE_KEEPER@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 1,
+      "name": "Warrior Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 2,
+      "name": "Axe",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 36,
+    "name": "Elder's Realmbreaker",
+    "tier": "8.0",
+    "item_power": 1200,
+    "identifier": "T8_2H_AXE_AVALON",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_AXE_AVALON@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 1,
+      "name": "Warrior Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 2,
+      "name": "Axe",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 68,
+    "name": "Elder's Broadsword",
+    "tier": "8.0",
+    "item_power": 1100,
+    "identifier": "T8_MAIN_SWORD",
+    "icon": "https://render.albiononline.com/v1/item/T8_MAIN_SWORD@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 1,
+      "name": "Warrior Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 3,
+      "name": "Sword",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 69,
+    "name": "Elder's Claymore",
+    "tier": "8.0",
+    "item_power": 1100,
+    "identifier": "T8_2H_CLAYMORE",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_CLAYMORE@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 1,
+      "name": "Warrior Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 3,
+      "name": "Sword",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 70,
+    "name": "Elder's Dual Swords",
+    "tier": "8.0",
+    "item_power": 1100,
+    "identifier": "T8_2H_DUALSWORD",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_DUALSWORD@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 1,
+      "name": "Warrior Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 3,
+      "name": "Sword",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 71,
+    "name": "Elder's Clarent Blade",
+    "tier": "8.0",
+    "item_power": 1125,
+    "identifier": "T8_MAIN_SCIMITAR_MORGANA",
+    "icon": "https://render.albiononline.com/v1/item/T8_MAIN_SCIMITAR_MORGANA@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 1,
+      "name": "Warrior Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 3,
+      "name": "Sword",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 72,
+    "name": "Elder's Carving Sword",
+    "tier": "8.0",
+    "item_power": 1150,
+    "identifier": "T8_2H_CLEAVER_HELL",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_CLEAVER_HELL@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 1,
+      "name": "Warrior Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 3,
+      "name": "Sword",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 73,
+    "name": "Elder's Galatine Pair",
+    "tier": "8.0",
+    "item_power": 1175,
+    "identifier": "T8_2H_DUALSCIMITAR_UNDEAD",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_DUALSCIMITAR_UNDEAD@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 1,
+      "name": "Warrior Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 3,
+      "name": "Sword",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 74,
+    "name": "Elder's Kingmaker",
+    "tier": "8.0",
+    "item_power": 1200,
+    "identifier": "T8_2H_CLAYMORE_AVALON",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_CLAYMORE_AVALON@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 1,
+      "name": "Warrior Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 3,
+      "name": "Sword",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 104,
+    "name": "Elder's Heavy Mace",
+    "tier": "8.0",
+    "item_power": 1100,
+    "identifier": "T8_2H_MACE",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_MACE@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 1,
+      "name": "Warrior Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 4,
+      "name": "Mace",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 105,
+    "name": "Elder's Morning Star",
+    "tier": "8.0",
+    "item_power": 1100,
+    "identifier": "T8_2H_FLAIL",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_FLAIL@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 1,
+      "name": "Warrior Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 4,
+      "name": "Mace",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 106,
+    "name": "Elder's Mace",
+    "tier": "8.0",
+    "item_power": 1100,
+    "identifier": "T8_MAIN_MACE",
+    "icon": "https://render.albiononline.com/v1/item/T8_MAIN_MACE@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 1,
+      "name": "Warrior Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 4,
+      "name": "Mace",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 107,
+    "name": "Elder's Bedrock Mace",
+    "tier": "8.0",
+    "item_power": 1125,
+    "identifier": "T8_MAIN_ROCKMACE_KEEPER",
+    "icon": "https://render.albiononline.com/v1/item/T8_MAIN_ROCKMACE_KEEPER@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 1,
+      "name": "Warrior Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 4,
+      "name": "Mace",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 108,
+    "name": "Elder's Incubus Mace",
+    "tier": "8.0",
+    "item_power": 1150,
+    "identifier": "T8_MAIN_MACE_HELL",
+    "icon": "https://render.albiononline.com/v1/item/T8_MAIN_MACE_HELL@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 1,
+      "name": "Warrior Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 4,
+      "name": "Mace",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 109,
+    "name": "Elder's Camlann Mace",
+    "tier": "8.0",
+    "item_power": 1175,
+    "identifier": "T8_2H_MACE_MORGANA",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_MACE_MORGANA@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 1,
+      "name": "Warrior Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 4,
+      "name": "Mace",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 110,
+    "name": "Elder's Oathkeepers",
+    "tier": "8.0",
+    "item_power": 1200,
+    "identifier": "T8_2H_DUALMACE_AVALON",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_DUALMACE_AVALON@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 1,
+      "name": "Warrior Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 4,
+      "name": "Mace",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 140,
+    "name": "Elder's Great Hammer",
+    "tier": "8.0",
+    "item_power": 1100,
+    "identifier": "T8_2H_HAMMER",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_HAMMER@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 1,
+      "name": "Warrior Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 5,
+      "name": "Hammer",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 141,
+    "name": "Elder's Polehammer",
+    "tier": "8.0",
+    "item_power": 1100,
+    "identifier": "T8_2H_POLEHAMMER",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_POLEHAMMER@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 1,
+      "name": "Warrior Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 5,
+      "name": "Hammer",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 142,
+    "name": "Elder's Hammer",
+    "tier": "8.0",
+    "item_power": 1100,
+    "identifier": "T8_MAIN_HAMMER",
+    "icon": "https://render.albiononline.com/v1/item/T8_MAIN_HAMMER@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 1,
+      "name": "Warrior Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 5,
+      "name": "Hammer",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 143,
+    "name": "Elder's Tombhammer",
+    "tier": "8.0",
+    "item_power": 1125,
+    "identifier": "T8_2H_HAMMER_UNDEAD",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_HAMMER_UNDEAD@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 1,
+      "name": "Warrior Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 5,
+      "name": "Hammer",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 144,
+    "name": "Elder's Forge Hammers",
+    "tier": "8.0",
+    "item_power": 1150,
+    "identifier": "T8_2H_DUALHAMMER_HELL",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_DUALHAMMER_HELL@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 1,
+      "name": "Warrior Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 5,
+      "name": "Hammer",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 145,
+    "name": "Elder's Grovekeeper",
+    "tier": "8.0",
+    "item_power": 1175,
+    "identifier": "T8_2H_RAM_KEEPER",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_RAM_KEEPER@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 1,
+      "name": "Warrior Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 5,
+      "name": "Hammer",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 146,
+    "name": "Elder's Hand of Justice",
+    "tier": "8.0",
+    "item_power": 1200,
+    "identifier": "T8_2H_HAMMER_AVALON",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_HAMMER_AVALON@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 1,
+      "name": "Warrior Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 5,
+      "name": "Hammer",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 176,
+    "name": "Elder's Light Crossbow",
+    "tier": "8.0",
+    "item_power": 1100,
+    "identifier": "T8_MAIN_1HCROSSBOW",
+    "icon": "https://render.albiononline.com/v1/item/T8_MAIN_1HCROSSBOW@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 1,
+      "name": "Warrior Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 6,
+      "name": "Crossbow",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 177,
+    "name": "Elder's Heavy Crossbow",
+    "tier": "8.0",
+    "item_power": 1100,
+    "identifier": "T8_2H_CROSSBOWLARGE",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_CROSSBOWLARGE@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 1,
+      "name": "Warrior Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 6,
+      "name": "Crossbow",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 178,
+    "name": "Elder's Crossbow",
+    "tier": "8.0",
+    "item_power": 1100,
+    "identifier": "T8_2H_CROSSBOW",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_CROSSBOW@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 1,
+      "name": "Warrior Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 6,
+      "name": "Crossbow",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 179,
+    "name": "Elder's Weeping Repeater",
+    "tier": "8.0",
+    "item_power": 1125,
+    "identifier": "T8_2H_REPEATINGCROSSBOW_UNDEAD",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_REPEATINGCROSSBOW_UNDEAD@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 1,
+      "name": "Warrior Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 6,
+      "name": "Crossbow",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 180,
+    "name": "Elder's Boltcasters",
+    "tier": "8.0",
+    "item_power": 1150,
+    "identifier": "T8_2H_DUALCROSSBOW_HELL",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_DUALCROSSBOW_HELL@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 1,
+      "name": "Warrior Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 6,
+      "name": "Crossbow",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 181,
+    "name": "Elder's Siegebow",
+    "tier": "8.0",
+    "item_power": 1175,
+    "identifier": "T8_2H_CROSSBOWLARGE_MORGANA",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_CROSSBOWLARGE_MORGANA@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 1,
+      "name": "Warrior Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 6,
+      "name": "Crossbow",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 182,
+    "name": "Elder's Energy Shaper",
+    "tier": "8.0",
+    "item_power": 1200,
+    "identifier": "T8_2H_CROSSBOW_CANNON_AVALON",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_CROSSBOW_CANNON_AVALON@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 1,
+      "name": "Warrior Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 6,
+      "name": "Crossbow",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 212,
+    "name": "Elder's Brawler Gloves",
+    "tier": "8.0",
+    "item_power": 1100,
+    "identifier": "T8_2H_KNUCKLES_SET1",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_KNUCKLES_SET1@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 1,
+      "name": "Warrior Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 7,
+      "name": "War Gloves",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 213,
+    "name": "Elder's Battle Bracers",
+    "tier": "8.0",
+    "item_power": 1100,
+    "identifier": "T8_2H_KNUCKLES_SET2",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_KNUCKLES_SET2@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 1,
+      "name": "Warrior Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 7,
+      "name": "War Gloves",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 214,
+    "name": "Elder's Spiked Gauntlets",
+    "tier": "8.0",
+    "item_power": 1100,
+    "identifier": "T8_2H_KNUCKLES_SET3",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_KNUCKLES_SET3@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 1,
+      "name": "Warrior Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 7,
+      "name": "War Gloves",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 215,
+    "name": "Elder's Ursine Maulers",
+    "tier": "8.0",
+    "item_power": 1125,
+    "identifier": "T8_2H_KNUCKLES_KEEPER",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_KNUCKLES_KEEPER@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 1,
+      "name": "Warrior Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 7,
+      "name": "War Gloves",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 216,
+    "name": "Elder's Hellfire Hands",
+    "tier": "8.0",
+    "item_power": 1150,
+    "identifier": "T8_2H_KNUCKLES_HELL",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_KNUCKLES_HELL@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 1,
+      "name": "Warrior Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 7,
+      "name": "War Gloves",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 217,
+    "name": "Elder's Ravenstrike Cestus",
+    "tier": "8.0",
+    "item_power": 1175,
+    "identifier": "T8_2H_KNUCKLES_MORGANA",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_KNUCKLES_MORGANA@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 1,
+      "name": "Warrior Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 7,
+      "name": "War Gloves",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 218,
+    "name": "Elder's Fists of Avalon",
+    "tier": "8.0",
+    "item_power": 1200,
+    "identifier": "T8_2H_KNUCKLES_AVALON",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_KNUCKLES_AVALON@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 1,
+      "name": "Warrior Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 7,
+      "name": "War Gloves",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 242,
+    "name": "Elder's Shield",
+    "tier": "8.0",
+    "item_power": 1100,
+    "identifier": "T8_OFF_SHIELD",
+    "icon": "https://render.albiononline.com/v1/item/T8_OFF_SHIELD@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 1,
+      "name": "Warrior Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 8,
+      "name": "Shield",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 243,
+    "name": "Elder's Sarcophagus",
+    "tier": "8.0",
+    "item_power": 1125,
+    "identifier": "T8_OFF_TOWERSHIELD_UNDEAD",
+    "icon": "https://render.albiononline.com/v1/item/T8_OFF_TOWERSHIELD_UNDEAD@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 1,
+      "name": "Warrior Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 8,
+      "name": "Shield",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 244,
+    "name": "Elder's Caitiff Shield",
+    "tier": "8.0",
+    "item_power": 1150,
+    "identifier": "T8_OFF_SHIELD_HELL",
+    "icon": "https://render.albiononline.com/v1/item/T8_OFF_SHIELD_HELL@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 1,
+      "name": "Warrior Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 8,
+      "name": "Shield",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 245,
+    "name": "Elder's Facebreaker",
+    "tier": "8.0",
+    "item_power": 1175,
+    "identifier": "T8_OFF_SPIKEDSHIELD_MORGANA",
+    "icon": "https://render.albiononline.com/v1/item/T8_OFF_SPIKEDSHIELD_MORGANA@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 1,
+      "name": "Warrior Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 8,
+      "name": "Shield",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 246,
+    "name": "Elder's Astral Aegis",
+    "tier": "8.0",
+    "item_power": 1200,
+    "identifier": "T8_OFF_SHIELD_AVALON",
+    "icon": "https://render.albiononline.com/v1/item/T8_OFF_SHIELD_AVALON@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 1,
+      "name": "Warrior Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 8,
+      "name": "Shield",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 277,
+    "name": "Elder's Warbow",
+    "tier": "8.0",
+    "item_power": 1100,
+    "identifier": "T8_2H_WARBOW",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_WARBOW@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 9,
+      "name": "Hunter Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 10,
+      "name": "Bow",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 278,
+    "name": "Elder's Bow",
+    "tier": "8.0",
+    "item_power": 1100,
+    "identifier": "T8_2H_BOW",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_BOW@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 9,
+      "name": "Hunter Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 10,
+      "name": "Bow",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 279,
+    "name": "Elder's Longbow",
+    "tier": "8.0",
+    "item_power": 1100,
+    "identifier": "T8_2H_LONGBOW",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_LONGBOW@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 9,
+      "name": "Hunter Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 10,
+      "name": "Bow",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 280,
+    "name": "Elder's Whispering Bow",
+    "tier": "8.0",
+    "item_power": 1125,
+    "identifier": "T8_2H_LONGBOW_UNDEAD",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_LONGBOW_UNDEAD@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 9,
+      "name": "Hunter Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 10,
+      "name": "Bow",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 281,
+    "name": "Elder's Wailing Bow",
+    "tier": "8.0",
+    "item_power": 1150,
+    "identifier": "T8_2H_BOW_HELL",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_BOW_HELL@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 9,
+      "name": "Hunter Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 10,
+      "name": "Bow",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 282,
+    "name": "Elder's Bow of Badon",
+    "tier": "8.0",
+    "item_power": 1175,
+    "identifier": "T8_2H_BOW_KEEPER",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_BOW_KEEPER@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 9,
+      "name": "Hunter Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 10,
+      "name": "Bow",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 283,
+    "name": "Elder's Mistpiercer",
+    "tier": "8.0",
+    "item_power": 1200,
+    "identifier": "T8_2H_BOW_AVALON",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_BOW_AVALON@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 9,
+      "name": "Hunter Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 10,
+      "name": "Bow",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 313,
+    "name": "Elder's Glaive",
+    "tier": "8.0",
+    "item_power": 1100,
+    "identifier": "T8_2H_GLAIVE",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_GLAIVE@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 9,
+      "name": "Hunter Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 11,
+      "name": "Spear",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 314,
+    "name": "Elder's Pike",
+    "tier": "8.0",
+    "item_power": 1100,
+    "identifier": "T8_2H_SPEAR",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_SPEAR@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 9,
+      "name": "Hunter Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 11,
+      "name": "Spear",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 315,
+    "name": "Elder's Spear",
+    "tier": "8.0",
+    "item_power": 1100,
+    "identifier": "T8_MAIN_SPEAR",
+    "icon": "https://render.albiononline.com/v1/item/T8_MAIN_SPEAR@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 9,
+      "name": "Hunter Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 11,
+      "name": "Spear",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 316,
+    "name": "Elder's Heron Spear",
+    "tier": "8.0",
+    "item_power": 1125,
+    "identifier": "T8_MAIN_SPEAR_KEEPER",
+    "icon": "https://render.albiononline.com/v1/item/T8_MAIN_SPEAR_KEEPER@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 9,
+      "name": "Hunter Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 11,
+      "name": "Spear",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 317,
+    "name": "Elder's Spirithunter",
+    "tier": "8.0",
+    "item_power": 1150,
+    "identifier": "T8_2H_HARPOON_HELL",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_HARPOON_HELL@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 9,
+      "name": "Hunter Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 11,
+      "name": "Spear",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 318,
+    "name": "Elder's Trinity Spear",
+    "tier": "8.0",
+    "item_power": 1175,
+    "identifier": "T8_2H_TRIDENT_UNDEAD",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_TRIDENT_UNDEAD@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 9,
+      "name": "Hunter Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 11,
+      "name": "Spear",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 319,
+    "name": "Elder's Daybreaker",
+    "tier": "8.0",
+    "item_power": 1200,
+    "identifier": "T8_MAIN_SPEAR_LANCE_AVALON",
+    "icon": "https://render.albiononline.com/v1/item/T8_MAIN_SPEAR_LANCE_AVALON@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 9,
+      "name": "Hunter Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 11,
+      "name": "Spear",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 349,
+    "name": "Elder's Great Nature Staff",
+    "tier": "8.0",
+    "item_power": 1100,
+    "identifier": "T8_2H_NATURESTAFF",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_NATURESTAFF@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 9,
+      "name": "Hunter Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 12,
+      "name": "Nature Staff",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 350,
+    "name": "Elder's Wild Staff",
+    "tier": "8.0",
+    "item_power": 1100,
+    "identifier": "T8_2H_WILDSTAFF",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_WILDSTAFF@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 9,
+      "name": "Hunter Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 12,
+      "name": "Nature Staff",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 351,
+    "name": "Elder's Nature Staff",
+    "tier": "8.0",
+    "item_power": 1100,
+    "identifier": "T8_MAIN_NATURESTAFF",
+    "icon": "https://render.albiononline.com/v1/item/T8_MAIN_NATURESTAFF@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 9,
+      "name": "Hunter Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 12,
+      "name": "Nature Staff",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 352,
+    "name": "Elder's Druidic Staff",
+    "tier": "8.0",
+    "item_power": 1125,
+    "identifier": "T8_MAIN_NATURESTAFF_KEEPER",
+    "icon": "https://render.albiononline.com/v1/item/T8_MAIN_NATURESTAFF_KEEPER@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 9,
+      "name": "Hunter Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 12,
+      "name": "Nature Staff",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 353,
+    "name": "Elder's Blight Staff",
+    "tier": "8.0",
+    "item_power": 1150,
+    "identifier": "T8_2H_NATURESTAFF_HELL",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_NATURESTAFF_HELL@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 9,
+      "name": "Hunter Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 12,
+      "name": "Nature Staff",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 354,
+    "name": "Elder's Rampant Staff",
+    "tier": "8.0",
+    "item_power": 1175,
+    "identifier": "T8_2H_NATURESTAFF_KEEPER",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_NATURESTAFF_KEEPER@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 9,
+      "name": "Hunter Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 12,
+      "name": "Nature Staff",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 355,
+    "name": "Elder's Ironroot Staff",
+    "tier": "8.0",
+    "item_power": 1200,
+    "identifier": "T8_MAIN_NATURESTAFF_AVALON",
+    "icon": "https://render.albiononline.com/v1/item/T8_MAIN_NATURESTAFF_AVALON@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 9,
+      "name": "Hunter Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 12,
+      "name": "Nature Staff",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 385,
+    "name": "Elder's Claws",
+    "tier": "8.0",
+    "item_power": 1100,
+    "identifier": "T8_2H_CLAWPAIR",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_CLAWPAIR@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 9,
+      "name": "Hunter Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 13,
+      "name": "Dagger",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 386,
+    "name": "Elder's Dagger",
+    "tier": "8.0",
+    "item_power": 1100,
+    "identifier": "T8_MAIN_DAGGER",
+    "icon": "https://render.albiononline.com/v1/item/T8_MAIN_DAGGER@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 9,
+      "name": "Hunter Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 13,
+      "name": "Dagger",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 387,
+    "name": "Elder's Dagger Pair",
+    "tier": "8.0",
+    "item_power": 1100,
+    "identifier": "T8_2H_DAGGERPAIR",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_DAGGERPAIR@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 9,
+      "name": "Hunter Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 13,
+      "name": "Dagger",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 388,
+    "name": "Elder's Bloodletter",
+    "tier": "8.0",
+    "item_power": 1125,
+    "identifier": "T8_MAIN_RAPIER_MORGANA",
+    "icon": "https://render.albiononline.com/v1/item/T8_MAIN_RAPIER_MORGANA@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 9,
+      "name": "Hunter Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 13,
+      "name": "Dagger",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 389,
+    "name": "Elder's Demonfang",
+    "tier": "8.0",
+    "item_power": 1150,
+    "identifier": "T8_MAIN_DAGGER_HELL",
+    "icon": "https://render.albiononline.com/v1/item/T8_MAIN_DAGGER_HELL@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 9,
+      "name": "Hunter Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 13,
+      "name": "Dagger",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 390,
+    "name": "Elder's Deathgivers",
+    "tier": "8.0",
+    "item_power": 1175,
+    "identifier": "T8_2H_DUALSICKLE_UNDEAD",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_DUALSICKLE_UNDEAD@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 9,
+      "name": "Hunter Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 13,
+      "name": "Dagger",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 391,
+    "name": "Elder's Bridled Fury",
+    "tier": "8.0",
+    "item_power": 1200,
+    "identifier": "T8_2H_DAGGER_KATAR_AVALON",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_DAGGER_KATAR_AVALON@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 9,
+      "name": "Hunter Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 13,
+      "name": "Dagger",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 421,
+    "name": "Elder's Quarterstaff",
+    "tier": "8.0",
+    "item_power": 1100,
+    "identifier": "T8_2H_QUARTERSTAFF",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_QUARTERSTAFF@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 9,
+      "name": "Hunter Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 14,
+      "name": "Quarterstaff",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 422,
+    "name": "Elder's Iron-clad Staff",
+    "tier": "8.0",
+    "item_power": 1100,
+    "identifier": "T8_2H_IRONCLADEDSTAFF",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_IRONCLADEDSTAFF@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 9,
+      "name": "Hunter Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 14,
+      "name": "Quarterstaff",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 423,
+    "name": "Elder's Double Bladed Staff",
+    "tier": "8.0",
+    "item_power": 1100,
+    "identifier": "T8_2H_DOUBLEBLADEDSTAFF",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_DOUBLEBLADEDSTAFF@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 9,
+      "name": "Hunter Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 14,
+      "name": "Quarterstaff",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 424,
+    "name": "Elder's Black Monk Staff",
+    "tier": "8.0",
+    "item_power": 1125,
+    "identifier": "T8_2H_COMBATSTAFF_MORGANA",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_COMBATSTAFF_MORGANA@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 9,
+      "name": "Hunter Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 14,
+      "name": "Quarterstaff",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 425,
+    "name": "Elder's Soulscythe",
+    "tier": "8.0",
+    "item_power": 1150,
+    "identifier": "T8_2H_TWINSCYTHE_HELL",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_TWINSCYTHE_HELL@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 9,
+      "name": "Hunter Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 14,
+      "name": "Quarterstaff",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 426,
+    "name": "Elder's Staff of Balance",
+    "tier": "8.0",
+    "item_power": 1175,
+    "identifier": "T8_2H_ROCKSTAFF_KEEPER",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_ROCKSTAFF_KEEPER@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 9,
+      "name": "Hunter Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 14,
+      "name": "Quarterstaff",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 427,
+    "name": "Elder's Grailseeker",
+    "tier": "8.0",
+    "item_power": 1200,
+    "identifier": "T8_2H_QUARTERSTAFF_AVALON",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_QUARTERSTAFF_AVALON@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 9,
+      "name": "Hunter Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 14,
+      "name": "Quarterstaff",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 433,
+    "name": "Elder's Torch",
+    "tier": "8.0",
+    "item_power": 1100,
+    "identifier": "T8_OFF_TORCH",
+    "icon": "https://render.albiononline.com/v1/item/T8_OFF_TORCH@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 9,
+      "name": "Hunter Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 15,
+      "name": "Torch",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 463,
+    "name": "Elder's Fire Staff",
+    "tier": "8.0",
+    "item_power": 1100,
+    "identifier": "T8_MAIN_FIRESTAFF",
+    "icon": "https://render.albiononline.com/v1/item/T8_MAIN_FIRESTAFF@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 16,
+      "name": "Mage Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 17,
+      "name": "Fire Staff",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 464,
+    "name": "Vendetta's Wrath",
+    "tier": "8.0",
+    "item_power": 1100,
+    "identifier": "T8_2H_FIRESTAFF",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_FIRESTAFF@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 16,
+      "name": "Mage Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 17,
+      "name": "Fire Staff",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 465,
+    "name": "Elder's Infernal Staff",
+    "tier": "8.0",
+    "item_power": 1100,
+    "identifier": "T8_2H_INFERNOSTAFF",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_INFERNOSTAFF@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 16,
+      "name": "Mage Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 17,
+      "name": "Fire Staff",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 466,
+    "name": "Elder's Wildfire Staff",
+    "tier": "8.0",
+    "item_power": 1125,
+    "identifier": "T8_MAIN_FIRESTAFF_KEEPER",
+    "icon": "https://render.albiononline.com/v1/item/T8_MAIN_FIRESTAFF_KEEPER@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 16,
+      "name": "Mage Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 17,
+      "name": "Fire Staff",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 467,
+    "name": "Elder's Brimstone Staff",
+    "tier": "8.0",
+    "item_power": 1150,
+    "identifier": "T8_2H_FIRESTAFF_HELL",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_FIRESTAFF_HELL@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 16,
+      "name": "Mage Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 17,
+      "name": "Fire Staff",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 468,
+    "name": "Elder's Blazing Staff",
+    "tier": "8.0",
+    "item_power": 1175,
+    "identifier": "T8_2H_INFERNOSTAFF_MORGANA",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_INFERNOSTAFF_MORGANA@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 16,
+      "name": "Mage Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 17,
+      "name": "Fire Staff",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 469,
+    "name": "Elder's Dawnsong",
+    "tier": "8.0",
+    "item_power": 1200,
+    "identifier": "T8_2H_FIRE_RINGPAIR_AVALON",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_FIRE_RINGPAIR_AVALON@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 16,
+      "name": "Mage Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 17,
+      "name": "Fire Staff",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 499,
+    "name": "Elder's Great Holy Staff",
+    "tier": "8.0",
+    "item_power": 1100,
+    "identifier": "T8_2H_HOLYSTAFF",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_HOLYSTAFF@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 16,
+      "name": "Mage Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 18,
+      "name": "Holy Staff",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 500,
+    "name": "Elder's Holy Staff",
+    "tier": "8.0",
+    "item_power": 1100,
+    "identifier": "T8_MAIN_HOLYSTAFF",
+    "icon": "https://render.albiononline.com/v1/item/T8_MAIN_HOLYSTAFF@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 16,
+      "name": "Mage Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 18,
+      "name": "Holy Staff",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 501,
+    "name": "Elder's Divine Staff",
+    "tier": "8.0",
+    "item_power": 1100,
+    "identifier": "T8_2H_DIVINESTAFF",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_DIVINESTAFF@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 16,
+      "name": "Mage Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 18,
+      "name": "Holy Staff",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 502,
+    "name": "Elder's Lifetouch Staff",
+    "tier": "8.0",
+    "item_power": 1125,
+    "identifier": "T8_MAIN_HOLYSTAFF_MORGANA",
+    "icon": "https://render.albiononline.com/v1/item/T8_MAIN_HOLYSTAFF_MORGANA@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 16,
+      "name": "Mage Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 18,
+      "name": "Holy Staff",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 503,
+    "name": "Elder's Fallen Staff",
+    "tier": "8.0",
+    "item_power": 1150,
+    "identifier": "T8_2H_HOLYSTAFF_HELL",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_HOLYSTAFF_HELL@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 16,
+      "name": "Mage Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 18,
+      "name": "Holy Staff",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 504,
+    "name": "Elder's Redemption Staff",
+    "tier": "8.0",
+    "item_power": 1175,
+    "identifier": "T8_2H_HOLYSTAFF_UNDEAD",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_HOLYSTAFF_UNDEAD@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 16,
+      "name": "Mage Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 18,
+      "name": "Holy Staff",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 505,
+    "name": "Elder's Hallowfall",
+    "tier": "8.0",
+    "item_power": 1200,
+    "identifier": "T8_MAIN_HOLYSTAFF_AVALON",
+    "icon": "https://render.albiononline.com/v1/item/T8_MAIN_HOLYSTAFF_AVALON@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 16,
+      "name": "Mage Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 18,
+      "name": "Holy Staff",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 535,
+    "name": "Elder's Enigmatic Staff",
+    "tier": "8.0",
+    "item_power": 1100,
+    "identifier": "T8_2H_ENIGMATICSTAFF",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_ENIGMATICSTAFF@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 16,
+      "name": "Mage Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 19,
+      "name": "Arcane Staff",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 536,
+    "name": "Elder's Arcane Staff",
+    "tier": "8.0",
+    "item_power": 1100,
+    "identifier": "T8_MAIN_ARCANESTAFF",
+    "icon": "https://render.albiononline.com/v1/item/T8_MAIN_ARCANESTAFF@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 16,
+      "name": "Mage Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 19,
+      "name": "Arcane Staff",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 537,
+    "name": "Elder's Great Arcane Staff",
+    "tier": "8.0",
+    "item_power": 1100,
+    "identifier": "T8_2H_ARCANESTAFF",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_ARCANESTAFF@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 16,
+      "name": "Mage Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 19,
+      "name": "Arcane Staff",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 538,
+    "name": "Elder's Witchwork Staff",
+    "tier": "8.0",
+    "item_power": 1125,
+    "identifier": "T8_MAIN_ARCANESTAFF_UNDEAD",
+    "icon": "https://render.albiononline.com/v1/item/T8_MAIN_ARCANESTAFF_UNDEAD@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 16,
+      "name": "Mage Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 19,
+      "name": "Arcane Staff",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 539,
+    "name": "Elder's Occult Staff",
+    "tier": "8.0",
+    "item_power": 1150,
+    "identifier": "T8_2H_ARCANESTAFF_HELL",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_ARCANESTAFF_HELL@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 16,
+      "name": "Mage Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 19,
+      "name": "Arcane Staff",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 540,
+    "name": "Elder's Malevolent Locus",
+    "tier": "8.0",
+    "item_power": 1175,
+    "identifier": "T8_2H_ENIGMATICORB_MORGANA",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_ENIGMATICORB_MORGANA@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 16,
+      "name": "Mage Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 19,
+      "name": "Arcane Staff",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 541,
+    "name": "Elder's Evensong",
+    "tier": "8.0",
+    "item_power": 1200,
+    "identifier": "T8_2H_ARCANE_RINGPAIR_AVALON",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_ARCANE_RINGPAIR_AVALON@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 16,
+      "name": "Mage Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 19,
+      "name": "Arcane Staff",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 571,
+    "name": "Elder's Frost Staff",
+    "tier": "8.0",
+    "item_power": 1100,
+    "identifier": "T8_MAIN_FROSTSTAFF",
+    "icon": "https://render.albiononline.com/v1/item/T8_MAIN_FROSTSTAFF@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 16,
+      "name": "Mage Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 20,
+      "name": "Frost Staff",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 572,
+    "name": "Elder's Glacial Staff",
+    "tier": "8.0",
+    "item_power": 1100,
+    "identifier": "T8_2H_GLACIALSTAFF",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_GLACIALSTAFF@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 16,
+      "name": "Mage Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 20,
+      "name": "Frost Staff",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 573,
+    "name": "Elder's Great Frost Staff",
+    "tier": "8.0",
+    "item_power": 1100,
+    "identifier": "T8_2H_FROSTSTAFF",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_FROSTSTAFF@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 16,
+      "name": "Mage Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 20,
+      "name": "Frost Staff",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 574,
+    "name": "Elder's Hoarfrost Staff",
+    "tier": "8.0",
+    "item_power": 1125,
+    "identifier": "T8_MAIN_FROSTSTAFF_KEEPER",
+    "icon": "https://render.albiononline.com/v1/item/T8_MAIN_FROSTSTAFF_KEEPER@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 16,
+      "name": "Mage Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 20,
+      "name": "Frost Staff",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 575,
+    "name": "Elder's Icicle Staff",
+    "tier": "8.0",
+    "item_power": 1150,
+    "identifier": "T8_2H_ICEGAUNTLETS_HELL",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_ICEGAUNTLETS_HELL@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 16,
+      "name": "Mage Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 20,
+      "name": "Frost Staff",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 576,
+    "name": "Elder's Permafrost Prism",
+    "tier": "8.0",
+    "item_power": 1175,
+    "identifier": "T8_2H_ICECRYSTAL_UNDEAD",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_ICECRYSTAL_UNDEAD@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 16,
+      "name": "Mage Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 20,
+      "name": "Frost Staff",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 577,
+    "name": "Elder's Chillhowl",
+    "tier": "8.0",
+    "item_power": 1200,
+    "identifier": "T8_MAIN_FROSTSTAFF_AVALON",
+    "icon": "https://render.albiononline.com/v1/item/T8_MAIN_FROSTSTAFF_AVALON@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 16,
+      "name": "Mage Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 20,
+      "name": "Frost Staff",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 607,
+    "name": "Elder's Cursed Staff",
+    "tier": "8.0",
+    "item_power": 1100,
+    "identifier": "T8_MAIN_CURSEDSTAFF",
+    "icon": "https://render.albiononline.com/v1/item/T8_MAIN_CURSEDSTAFF@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 16,
+      "name": "Mage Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 21,
+      "name": "Cursed Staff",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 608,
+    "name": "Elder's Demonic Staff",
+    "tier": "8.0",
+    "item_power": 1100,
+    "identifier": "T8_2H_DEMONICSTAFF",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_DEMONICSTAFF@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 16,
+      "name": "Mage Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 21,
+      "name": "Cursed Staff",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 609,
+    "name": "Elder's Great Cursed Staff",
+    "tier": "8.0",
+    "item_power": 1100,
+    "identifier": "T8_2H_CURSEDSTAFF",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_CURSEDSTAFF@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 16,
+      "name": "Mage Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 21,
+      "name": "Cursed Staff",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 610,
+    "name": "Elder's Lifecurse Staff",
+    "tier": "8.0",
+    "item_power": 1125,
+    "identifier": "T8_MAIN_CURSEDSTAFF_UNDEAD",
+    "icon": "https://render.albiononline.com/v1/item/T8_MAIN_CURSEDSTAFF_UNDEAD@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 16,
+      "name": "Mage Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 21,
+      "name": "Cursed Staff",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 611,
+    "name": "Elder's Cursed Skull",
+    "tier": "8.0",
+    "item_power": 1150,
+    "identifier": "T8_2H_SKULLORB_HELL",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_SKULLORB_HELL@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 16,
+      "name": "Mage Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 21,
+      "name": "Cursed Staff",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 612,
+    "name": "Elder's Damnation Staff",
+    "tier": "8.0",
+    "item_power": 1175,
+    "identifier": "T8_2H_CURSEDSTAFF_MORGANA",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_CURSEDSTAFF_MORGANA@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 16,
+      "name": "Mage Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 21,
+      "name": "Cursed Staff",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 613,
+    "name": "Elder's Shadowcaller",
+    "tier": "8.0",
+    "item_power": 1200,
+    "identifier": "T8_MAIN_CURSEDSTAFF_AVALON",
+    "icon": "https://render.albiononline.com/v1/item/T8_MAIN_CURSEDSTAFF_AVALON@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 16,
+      "name": "Mage Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 21,
+      "name": "Cursed Staff",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 618,
+    "name": "Rosalia's Diary",
+    "tier": "8.0",
+    "item_power": 1100,
+    "identifier": "T8_OFF_BOOK",
+    "icon": "https://render.albiononline.com/v1/item/T8_OFF_BOOK@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 16,
+      "name": "Mage Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 22,
+      "name": "Tome of Spells",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 638,
+    "name": "Elder's Leering Cane",
+    "tier": "8.0",
+    "item_power": 1150,
+    "identifier": "T8_OFF_JESTERCANE_HELL",
+    "icon": "https://render.albiononline.com/v1/item/T8_OFF_JESTERCANE_HELL@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 9,
+      "name": "Hunter Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 15,
+      "name": "Torch",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 643,
+    "name": "Elder's Cryptcandle",
+    "tier": "8.0",
+    "item_power": 1175,
+    "identifier": "T8_OFF_LAMP_UNDEAD",
+    "icon": "https://render.albiononline.com/v1/item/T8_OFF_LAMP_UNDEAD@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 9,
+      "name": "Hunter Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 15,
+      "name": "Torch",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 648,
+    "name": "Elder's Sacred Scepter",
+    "tier": "8.0",
+    "item_power": 1200,
+    "identifier": "T8_OFF_TALISMAN_AVALON",
+    "icon": "https://render.albiononline.com/v1/item/T8_OFF_TALISMAN_AVALON@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 9,
+      "name": "Hunter Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 15,
+      "name": "Torch",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 653,
+    "name": "Elder's Eye of Secrets",
+    "tier": "8.0",
+    "item_power": 1125,
+    "identifier": "T8_OFF_ORB_MORGANA",
+    "icon": "https://render.albiononline.com/v1/item/T8_OFF_ORB_MORGANA@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 16,
+      "name": "Mage Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 22,
+      "name": "Tome of Spells",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 658,
+    "name": "Elder's Muisak",
+    "tier": "8.0",
+    "item_power": 1150,
+    "identifier": "T8_OFF_DEMONSKULL_HELL",
+    "icon": "https://render.albiononline.com/v1/item/T8_OFF_DEMONSKULL_HELL@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 16,
+      "name": "Mage Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 22,
+      "name": "Tome of Spells",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 663,
+    "name": "Elder's Taproot",
+    "tier": "8.0",
+    "item_power": 1175,
+    "identifier": "T8_OFF_TOTEM_KEEPER",
+    "icon": "https://render.albiononline.com/v1/item/T8_OFF_TOTEM_KEEPER@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 16,
+      "name": "Mage Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 22,
+      "name": "Tome of Spells",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 668,
+    "name": "Elder's Celestial Censer",
+    "tier": "8.0",
+    "item_power": 1200,
+    "identifier": "T8_OFF_CENSER_AVALON",
+    "icon": "https://render.albiononline.com/v1/item/T8_OFF_CENSER_AVALON@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 16,
+      "name": "Mage Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 22,
+      "name": "Tome of Spells",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 674,
+    "name": "Elder's Prowling Staff",
+    "tier": "8.0",
+    "item_power": 1100,
+    "identifier": "T8_2H_SHAPESHIFTER_SET1",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_SHAPESHIFTER_SET1@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 9,
+      "name": "Hunter Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 69,
+      "name": "Shapeshifter Staff",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 679,
+    "name": "Elder's Rootbound Staff",
+    "tier": "8.0",
+    "item_power": 1100,
+    "identifier": "T8_2H_SHAPESHIFTER_SET2",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_SHAPESHIFTER_SET2@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 9,
+      "name": "Hunter Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 69,
+      "name": "Shapeshifter Staff",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 684,
+    "name": "Elder's Primal Staff",
+    "tier": "8.0",
+    "item_power": 1100,
+    "identifier": "T8_2H_SHAPESHIFTER_SET3",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_SHAPESHIFTER_SET3@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 9,
+      "name": "Hunter Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 69,
+      "name": "Shapeshifter Staff",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 689,
+    "name": "Elder's Bloodmoon Staff",
+    "tier": "8.0",
+    "item_power": 1125,
+    "identifier": "T8_2H_SHAPESHIFTER_MORGANA",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_SHAPESHIFTER_MORGANA@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 9,
+      "name": "Hunter Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 69,
+      "name": "Shapeshifter Staff",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 694,
+    "name": "Elder's Hellspawn Staff",
+    "tier": "8.0",
+    "item_power": 1150,
+    "identifier": "T8_2H_SHAPESHIFTER_HELL",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_SHAPESHIFTER_HELL@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 9,
+      "name": "Hunter Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 69,
+      "name": "Shapeshifter Staff",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 699,
+    "name": "Elder's Earthrune Staff",
+    "tier": "8.0",
+    "item_power": 1175,
+    "identifier": "T8_2H_SHAPESHIFTER_KEEPER",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_SHAPESHIFTER_KEEPER@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 9,
+      "name": "Hunter Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 69,
+      "name": "Shapeshifter Staff",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 704,
+    "name": "Elder's Lightcaller",
+    "tier": "8.0",
+    "item_power": 1200,
+    "identifier": "T8_2H_SHAPESHIFTER_AVALON",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_SHAPESHIFTER_AVALON@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 9,
+      "name": "Hunter Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 69,
+      "name": "Shapeshifter Staff",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 709,
+    "name": "Elder's Mistcaller",
+    "tier": "8.0",
+    "item_power": 1125,
+    "identifier": "T8_OFF_HORN_KEEPER",
+    "icon": "https://render.albiononline.com/v1/item/T8_OFF_HORN_KEEPER@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 9,
+      "name": "Hunter Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 15,
+      "name": "Torch",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 797,
+    "name": "Elder's Astral Staff",
+    "tier": "8.0",
+    "item_power": 1200,
+    "identifier": "T8_2H_ARCANESTAFF_CRYSTAL",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_ARCANESTAFF_CRYSTAL@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 16,
+      "name": "Mage Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 19,
+      "name": "Arcane Staff",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 798,
+    "name": "Elder's Skystrider Bow",
+    "tier": "8.0",
+    "item_power": 1200,
+    "identifier": "T8_2H_BOW_CRYSTAL",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_BOW_CRYSTAL@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 9,
+      "name": "Hunter Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 10,
+      "name": "Bow",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 799,
+    "name": "Elder's Twin Slayers",
+    "tier": "8.0",
+    "item_power": 1200,
+    "identifier": "T8_2H_DAGGERPAIR_CRYSTAL",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_DAGGERPAIR_CRYSTAL@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 9,
+      "name": "Hunter Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 13,
+      "name": "Dagger",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 800,
+    "name": "Elder's Phantom Twinblade",
+    "tier": "8.0",
+    "item_power": 1200,
+    "identifier": "T8_2H_DOUBLEBLADEDSTAFF_CRYSTAL",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_DOUBLEBLADEDSTAFF_CRYSTAL@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 9,
+      "name": "Hunter Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 14,
+      "name": "Quarterstaff",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 801,
+    "name": "Elder's Arclight Blasters",
+    "tier": "8.0",
+    "item_power": 1200,
+    "identifier": "T8_2H_DUALCROSSBOW_CRYSTAL",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_DUALCROSSBOW_CRYSTAL@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 1,
+      "name": "Warrior Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 6,
+      "name": "Crossbow",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 802,
+    "name": "Elder's Arctic Staff",
+    "tier": "8.0",
+    "item_power": 1200,
+    "identifier": "T8_2H_FROSTSTAFF_CRYSTAL",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_FROSTSTAFF_CRYSTAL@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 16,
+      "name": "Mage Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 20,
+      "name": "Frost Staff",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 803,
+    "name": "Elder's Rift Glaive",
+    "tier": "8.0",
+    "item_power": 1200,
+    "identifier": "T8_2H_GLAIVE_CRYSTAL",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_GLAIVE_CRYSTAL@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 9,
+      "name": "Hunter Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 11,
+      "name": "Spear",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 804,
+    "name": "Elder's Truebolt Hammer",
+    "tier": "8.0",
+    "item_power": 1200,
+    "identifier": "T8_2H_HAMMER_CRYSTAL",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_HAMMER_CRYSTAL@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 1,
+      "name": "Warrior Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 5,
+      "name": "Hammer",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 805,
+    "name": "Elder's Exalted Staff",
+    "tier": "8.0",
+    "item_power": 1200,
+    "identifier": "T8_2H_HOLYSTAFF_CRYSTAL",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_HOLYSTAFF_CRYSTAL@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 16,
+      "name": "Mage Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 18,
+      "name": "Holy Staff",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 806,
+    "name": "Elder's Black Hands",
+    "tier": "8.0",
+    "item_power": 1150,
+    "identifier": "T8_2H_IRONGAUNTLETS_HELL",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_IRONGAUNTLETS_HELL@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 1,
+      "name": "Warrior Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 7,
+      "name": "War Gloves",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 807,
+    "name": "Elder's Forcepulse Bracers",
+    "tier": "8.0",
+    "item_power": 1200,
+    "identifier": "T8_2H_KNUCKLES_CRYSTAL",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_KNUCKLES_CRYSTAL@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 1,
+      "name": "Warrior Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 7,
+      "name": "War Gloves",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 808,
+    "name": "Elder's Crystal Reaper",
+    "tier": "8.0",
+    "item_power": 1200,
+    "identifier": "T8_2H_SCYTHE_CRYSTAL",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_SCYTHE_CRYSTAL@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 1,
+      "name": "Warrior Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 2,
+      "name": "Axe",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 809,
+    "name": "Elder's Stillgaze Staff",
+    "tier": "8.0",
+    "item_power": 1200,
+    "identifier": "T8_2H_SHAPESHIFTER_CRYSTAL",
+    "icon": "https://render.albiononline.com/v1/item/T8_2H_SHAPESHIFTER_CRYSTAL@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 9,
+      "name": "Hunter Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 69,
+      "name": "Shapeshifter Staff",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 810,
+    "name": "Elder's Rotcaller Staff",
+    "tier": "8.0",
+    "item_power": 1200,
+    "identifier": "T8_MAIN_CURSEDSTAFF_CRYSTAL",
+    "icon": "https://render.albiononline.com/v1/item/T8_MAIN_CURSEDSTAFF_CRYSTAL@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 16,
+      "name": "Mage Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 21,
+      "name": "Cursed Staff",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 811,
+    "name": "Elder's Flamewalker Staff",
+    "tier": "8.0",
+    "item_power": 1200,
+    "identifier": "T8_MAIN_FIRESTAFF_CRYSTAL",
+    "icon": "https://render.albiononline.com/v1/item/T8_MAIN_FIRESTAFF_CRYSTAL@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 16,
+      "name": "Mage Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 17,
+      "name": "Fire Staff",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 812,
+    "name": "Elder's Dreadstorm Monarch",
+    "tier": "8.0",
+    "item_power": 1200,
+    "identifier": "T8_MAIN_MACE_CRYSTAL",
+    "icon": "https://render.albiononline.com/v1/item/T8_MAIN_MACE_CRYSTAL@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 1,
+      "name": "Warrior Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 4,
+      "name": "Mace",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 813,
+    "name": "Elder's Forgebark Staff",
+    "tier": "8.0",
+    "item_power": 1200,
+    "identifier": "T8_MAIN_NATURESTAFF_CRYSTAL",
+    "icon": "https://render.albiononline.com/v1/item/T8_MAIN_NATURESTAFF_CRYSTAL@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 9,
+      "name": "Hunter Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 12,
+      "name": "Nature Staff",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 814,
+    "name": "Elder's Infinity Blade",
+    "tier": "8.0",
+    "item_power": 1200,
+    "identifier": "T8_MAIN_SWORD_CRYSTAL",
+    "icon": "https://render.albiononline.com/v1/item/T8_MAIN_SWORD_CRYSTAL@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 1,
+      "name": "Warrior Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 3,
+      "name": "Sword",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 815,
+    "name": "Elder's Unbreakable Ward",
+    "tier": "8.0",
+    "item_power": 1200,
+    "identifier": "T8_OFF_SHIELD_CRYSTAL",
+    "icon": "https://render.albiononline.com/v1/item/T8_OFF_SHIELD_CRYSTAL@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 1,
+      "name": "Warrior Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 8,
+      "name": "Shield",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 816,
+    "name": "Elder's Timelocked Grimoire",
+    "tier": "8.0",
+    "item_power": 1200,
+    "identifier": "T8_OFF_TOME_CRYSTAL",
+    "icon": "https://render.albiononline.com/v1/item/T8_OFF_TOME_CRYSTAL@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 16,
+      "name": "Mage Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 22,
+      "name": "Tome of Spells",
+      "type": "weapon"
+    }
+  },
+  {
+    "id": 817,
+    "name": "Elder's Blueflame Torch",
+    "tier": "8.0",
+    "item_power": 1200,
+    "identifier": "T8_OFF_TORCH_CRYSTAL",
+    "icon": "https://render.albiononline.com/v1/item/T8_OFF_TORCH_CRYSTAL@0.png?quality=0&size=217&locale=en",
+    "category": {
+      "id": 9,
+      "name": "Hunter Weapons",
+      "type": "weapon"
+    },
+    "subcategory": {
+      "id": 15,
+      "name": "Torch",
+      "type": "weapon"
+    }
+  }
+]
